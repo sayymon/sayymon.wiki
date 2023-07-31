@@ -9,6 +9,6 @@ Welcome to the sayymon wiki!
 Bem-vindo ao wiki do sayymon!
 
 * [Sobre mim](https://github.com/sayymon/sayymon/wiki/Sobre-Mim)
-* [Formação Acadêmica](https://github.com/sayymon/sayymon/wiki/Formacao_Academica)
+* [Formação Acadêmica](https://github.com/sayymon/sayymon/wiki/Formação-Acadêmica)
 * [Conhecimentos](https://github.com/sayymon/sayymon/wiki/Conhecimentos)
 * [Experiência profissional](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional)
