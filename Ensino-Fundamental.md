@@ -1,5 +1,7 @@
 Durante o período do ensino fundamental, que ocorreu de 2000 a 2007 na escola E.E Zilda Romeiro Pinto Moreira da Silva, eu já tinha uma base de leitura adquirida na pré-escola, mas estava em um estágio crucial de desenvolvimento para aquisição de habilidades, competências e conhecimentos mais profundos. Nessa fase, o ensino brasileiro possuia uma estrutura mais sólida e abordou uma variedade de disciplinas para construir uma base sólida de conhecimento e habilidades.
 
+## Habilidades e Competências
+
 Nesse tempo, eu pude desenvolver várias habilidades e competências como:
 
 ### Leitura Avançada
@@ -29,6 +31,8 @@ Comecei a analisar informações de maneira um pouco mais profunda, formulando p
 ### Criatividade 
 
 Continuei a desenvolver minha criatividade por meio de atividades artísticas, apresentações e até maquetes que era bem comum de fazermos na época.
+
+## Matérias
 
 No ensino fundamental, recordando tive as seguintes matérias:
 
