@@ -12,12 +12,13 @@ Da minha infância ainda tenho lembranças dos meus 3 aos 5 anos onde gostava mu
 
 ### Alfabetização
 
-Meu processo de alfabetização se deu inicio nesta época 1995-1997 onde também gostava de desenhar principalmente alguns animes como Dragon Ball, Pokémon, e também de inventar alguns personagens dos quais usava da imaginação. 
+Meu processo de alfabetização se deu inicio nesta época 1995-1997 do qual fui para a [pré-escola](https://github.com/sayymon/sayymon/wiki/Pr%C3%A9%E2%80%90Escola), gostava de desenhar principalmente alguns animes como Dragon Ball, Pokémon, e também de inventar alguns personagens dos quais usava da imaginação. 
 
 Por volta do ano de 1998 com 5-6 anos onde já sabia ler e escrever
 
 Nesta época estudava em uma escola particular chamada Margarida Maria localizada no bairro , lá fazia aulas de Judô e me divertia com os amiguinhos jogando futebol ou brincando de "pega-pega" e outras brincadeiras da época
-1º Videogame(Master System)
+
+### 1º Videogame(Master System)
 
 Tive acesso ao meu primeiro vídeo game, o master system do qual marcou uma fase da minha infância onde me divertia com jogos como Sonic the Hedgehog, Alex Kidd e California Games.
 
