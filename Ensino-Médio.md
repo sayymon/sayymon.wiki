@@ -28,18 +28,34 @@ Enfrentei problemas e desafios mais complexos em diversas matérias, o que me pe
 
 ## Matérias Envolvidas
 
-### Língua Portuguesa: Além de aprimorar a linguagem e a escrita, aprofundei-me em análises literárias, interpretações mais sofisticadas de textos e produções textuais mais complexas.
+### Língua Portuguesa
 
-Matemática: Explorei conceitos mais avançados de matemática, incluindo cálculo, geometria analítica e trigonometria, preparando-me para áreas mais específicas dessa disciplina.
+Além de aprimorar a linguagem e a escrita, aprofundei-me em análises literárias, interpretações mais sofisticadas de textos e produções textuais mais complexas.
 
-Ciências da Natureza: Aprofundei-me em biologia, química e física, estudando tópicos mais detalhados dessas áreas e realizando experimentos mais complexos.
+### Matemática
 
-História e Geografia: Estudei períodos históricos mais profundos, bem como questões geopolíticas e econômicas mais complexas.
+Explorei conceitos mais avançados de matemática, incluindo cálculo, geometria analítica e trigonometria, preparando-me para áreas mais específicas dessa disciplina.
 
-Língua Estrangeira: Continuando meus estudos em língua estrangeira, aprofundei meu vocabulário e gramática, visando uma comunicação mais fluente.
+### Ciências da Natureza
 
-Educação Física: Participei de atividades esportivas mais avançadas, incentivando não apenas a saúde física, mas também o trabalho em equipe e a liderança.
+Aprofundei-me em biologia, química e física, estudando tópicos mais detalhados dessas áreas e realizando experimentos mais complexos.
 
-Filosofia e Sociologia: Introdução a conceitos filosóficos e sociológicos, explorando temas como ética, política, sociedade e cultura.
+### História e Geografia
 
-Preparação para Vestibulares e ENEM: Em preparação para ingressar em uma graduação, participei de atividades específicas voltadas para a aprovação em exames vestibulares e no ENEM (Exame Nacional do Ensino Médio).
+Estudei períodos históricos mais profundos, bem como questões geopolíticas e econômicas mais complexas.
+
+### Língua Estrangeira
+
+Continuando meus estudos em língua estrangeira, aprofundei meu vocabulário e gramática, visando uma comunicação mais fluente.
+
+### Educação Física
+
+Participei de atividades esportivas como interclasses, incentivando não apenas a saúde física, mas também o trabalho em equipe e a liderança.
+
+### Filosofia e Sociologia
+
+Introdução a conceitos filosóficos e sociológicos, explorando temas como ética, política, sociedade e cultura.
+
+### Preparação para Vestibulares e ENEM
+
+Em preparação para ingressar em uma graduação, participei de atividades específicas voltadas para a aprovação em exames vestibulares e no ENEM (Exame Nacional do Ensino Médio).
