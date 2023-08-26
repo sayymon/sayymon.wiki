@@ -1,6 +1,6 @@
 Abaixo um pouco da minha tragetória Acadêmica:
 
-* Pré-escola : Margarida Maria (1996 - 1999)
+* [Pré-escola](https://github.com/sayymon/sayymon/wiki/Pr%C3%A9%E2%80%90Escola) : Margarida Maria (1996 - 1999)
 * Ensino Fundamental: E.E Zilda Romeiro Pinto Moreira da Silva - (2000 - 2007)
 * Ensino Médio: E.E Antônio Pratici - (2008 - 2010)
 * Graduação : Análise e Desenvolvimento de Sistemas
