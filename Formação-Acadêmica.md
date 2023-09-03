@@ -6,8 +6,7 @@ Abaixo um pouco da minha tragetória Acadêmica:
 * [Graduação](https://github.com/sayymon/sayymon/wiki/Gradua%C3%A7%C3%A3o) : Análise e Desenvolvimento de Sistemas
    * [UNIP](https://github.com/sayymon/sayymon/wiki/Gradua%C3%A7%C3%A3o#unip)  (2011 - 2011) / 1º Semestre
    * [ENIAC](https://github.com/sayymon/sayymon/wiki/Gradua%C3%A7%C3%A3o#eniac) (2011 - 2014) / 2º,3º,4º e 5° Semestre
-* Pós Graduação : Engenharia de Software
-   * FIAP (2016 - 2018)
-* Pós Graduação EAD : Arquitetura de Software
-   * UNICIV (2021 - 2022)
+* Pós Graduações : 
+   * Engenharia de Software : FIAP (2016 - 2018) 
+   * Arquitetura de Software : UNICIV (2021 - 2022)
 
