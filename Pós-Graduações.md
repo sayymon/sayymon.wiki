@@ -1,8 +1,8 @@
 Durante o meu desenvolvimento profissional senti necessidade de aprofundar alguns conhecimentos relacionados a minha area de Analise e desenvolvimento de Software se expecializando ainda mais em assuntos como engenharia de software e tambem questões de arquitetura
 
-## Engenharia de Software (FIAP - 2016 a 2018):
+## Engenharia de Software 
 
-A decisão de embarcar em uma pós-graduação em Engenharia de Software reflete minha busca constante por aprimorar e aprofundar meus conhecimentos em um campo que senti necessidade para ser um profissional ainda mais completo. Durante minha graduação em Análise e Desenvolvimento de Sistemas e diversos projetos que atuei na Porto Seguro, percebi que a Engenharia de Software não apenas desempenha um papel crucial no desenvolvimento de sistemas eficazes, mas também é essencial para garantir que esses sistemas sejam confiáveis, seguros e tbm escaláveis.
+A decisão de embarcar em uma pós-graduação em Engenharia de Software na FIAP de 2016 a 2018, reflete minha busca constante por aprimorar e aprofundar meus conhecimentos em um campo que senti necessidade para ser um profissional ainda mais completo. Durante minha graduação em Análise e Desenvolvimento de Sistemas e diversos projetos que atuei na Porto Seguro, percebi que a Engenharia de Software não apenas desempenha um papel crucial no desenvolvimento de sistemas eficazes, mas também é essencial para garantir que esses sistemas sejam confiáveis, seguros e tbm escaláveis.
 
 Minha motivação se baseiou em no desejo de aprimorar minhas habilidades em conseguir projetar soluções de software de forma cada vez mais profissional, compreendendo os processos de desenvolvimento de software em um nível mais profundo aprendendo as melhores práticas em cada fase do ciclo de vida do software. 
 
@@ -117,7 +117,7 @@ A ideia de revisões de código como prática era algo não tão praticado quem 
 
 Nessa época conheci conceitos como piramide de testes, TDD e praticas para desde o inicio do desenvolvimento do software realizar as tarefas com confiável e de alta qualidade aos clientes.
 
-### Projeto de Conclusão de Curso
+#### Projeto de Conclusão de Curso
 
 O intuito desse projeto foi agente pegar um cliente real e aplicar todos os conceitos, tecnicas e conhecimentos.
 
