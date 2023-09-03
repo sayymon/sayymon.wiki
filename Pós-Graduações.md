@@ -12,6 +12,69 @@ Me manteve atualizado com as tendências e práticas, proporcionando uma base s�
 
 ### Habilidades e Competências:
 
+#### Desenvolvimento de Software 
+
+Adquiri habilidades consideraveis em desenvolvimento de software com essa pós as materias para a época ajudaram bastante, e me capacitara a criar sistemas complexos e eficientes usando das melhores e mais adequadas tecnicas para cada necessidade.
+
+#### Arquitetura de Software 
+
+Pude compreender os princípios de design de sistemas corporativos e de startups, o diferencial foi aprender como criar arquiteturas aderentes e escaláveis em conformidade com o contexto de negocio e respectivos requisitos.
+
+#### Qualidade de Software 
+
+Consegui mudar o meu mindset em relação a aplicar e tratar a qualidade desde a concepção da iniciativa do software, implementar práticas de qualidade durante todo o ciclo de desenvolvimento, avaliando e priorizando os testes em cada fase e nivel do software, usar praticas de garantia de qualidade como revisão de código e analise continua de metricas de qualidade.
+
+#### Engenharia de Requisitos 
+
+Aprendi usar efetivamente da ideia de engenharia para saber como coletar, analisar e documentar requisitos de software de forma eficaz e sustentavel para a evolução como produto atentendo os requisitos que envolvem a solução de software.
+
+#### Gestão de Projetos de Software 
+
+Dismitifiquei algumas fases do ciclo de vida do software e efetiva concepção do ciclo de gerenciamento de uma demanda, importancia dos planejamentos, seleção priorização para alocação do time e a respectiva analise de custos recursos, envolvidos para um progresso saudável de um projeto/iniciativa ou startup.
+
+#### Uso de Ferramentas de Engenharia de Software 
+
+Fui apresentado a ferramentas voltadas para a Engenharia de Software, para alem de documentar guiar durante todo o processo e mapeamento dos requisitos juntamente ao design da solução e definição
+
+#### Resolução e prevenção de Problemas 
+
+Desenvolvi habilidades sólidas para mitigar,identificar e resolver problemas complexos que podem acarretar em situações de prejuizo e/ou inviabilidade de uso do software para o cliente final. Uma ferramenta legal foi o diagrama de Ichikawa que aprendi a usar nessa época para mapear a causa raiz
+
+#### Comunicação Empresarial
+
+Aprendi a comunicar ideias técnicas e relacionadas ao negócio de forma clara e eficaz, tanto para pessoas mais técnicas da equipe quanto para stakeholders mais voltados ao negócio.
+
+#### Trabalho em Equipe 
+
+Adquiri mais experiência em colaborar efetivamente em equipes multidisciplinares, incluindo Gerentes de projeto, Analistas de Negócio outros desenvolvedores, designers e principalmente com o Cliente final.
+
+#### Pensamento Crítico 
+
+Pude aprimorar como analisar criticamente problemas, identificar oportunidades de soluções , tomando decisões embasadas em situações utilizando das tecnicas aprendidas neste curso juntamente com a experiencia adiquirada ao longo de outros projetos e ferramentas auxiliares.
+
+#### Adaptabilidade 
+
+Passei a se adaptar a ambientes de trabalho dinâmicos e às mudanças tecnológicas constantes, foi algo que me deparei nessa época e foi importante para minha evolução a experiencia da pós graduação.
+
+#### Gestão de Tempo 
+
+Aprendi melhor a gerenciar o meu proprio tempo e quantificar esforço de atividadesPossui habilidades sólidas de gerenciamento de tempo para cumprir prazos e priorizar tarefas.
+
+#### Aprendizado Contínuo 
+
+Estar sempre antenado e atualizado sobre as tendencias se tornou um compromisso com a minha aprendizagem contínua nesta época.
+
+#### Liderança Técnica
+
+Tive confiança e atitude de liderar tecnicamente projetos durante esse ciclo da pós-graduação, também pode enfatizar habilidades de liderança para desenvolvimento dos projetos dos quais estava envolvido
+
+#### Tomada de Decisões 
+
+Desenvolvi capacidade de tomar decisões informadas e estratégicas para o progresso dos meus projetos e demandas que estava envolvido.
+
+#### Compreensão de Negócios 
+
+Percebi que o conhecimento sobre a Engenharia de Software se relaciona com os objetivos de negócios e a capacidade de alinhar estratégias técnicas com metas empresariais.
 
 ### Matérias Envolvidas:
 
@@ -136,6 +199,20 @@ Minha escolha de fazer uma segunda pós-graduação em Arquitetura de Software f
 
 Minha motivação para essa pós-graduação foi impulsionada pelo desejo de compreender a fundo os princípios subjacentes à concepção de sistemas robustos e escaláveis. Ao mergulhar na Arquitetura de Software, busquei aprender como equilibrar desempenho, segurança, escalabilidade e outros fatores críticos na concepção de sistemas. Além disso, a pós-graduação me proporcionou a oportunidade de explorar abordagens arquiteturais avançadas, como microsserviços e computação em nuvem, que estavam em ascendencia na época.
 
+### Habilidades e Competências:
+
+### Matérias Envolvidas:
+
+Processos de Software Prescritivos e Ágeis
+Qualidade de Código Fonte (Clean Code)
+Front-End com Html, CSS, Javascript e Angular
+Desenvolvimento Back-End em Java com Spring Boot
+Tecnologia WebServices e Restfull
+Teste de Software
+Containers : Docker e Kubernetes
+Analise Orientada a Objetos
+DevOps e testes Automatizados
+Arquitetura de Software e Engenharia de Requisitos
 
 ### Histórico : 
 
