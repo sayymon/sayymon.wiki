@@ -259,13 +259,34 @@ Agregou bastante no meu processo de adaptação e desenvolvimento de microservi�
 
 #### Teste de Software
 
+Foi uma materia focada na importância dos testes para garantir a qualidade do software. 
+
+Revisei os conceitos e processo de mapeamento e criação dos casos de teste, desenvolver testes de unidade, integração e aceitação. 
+Reforçando o papel crucial dos testes na mitigação de bugs e no aumento da confiabilidade do software.
+
 #### Containers : Docker e Kubernetes
+
+Tive um contato interessante com o mundo dos containers tinha pouca experiencia com esse tipo de técnologia, dai aprendi como funcionava um container os beneficios e pq estava naquela época revolucionado a forma que desenvolvemos o software de forma escalavel
+
+Principais comandos e como configurar em projetos independentes da tecnologia
+
+E por fim o Kubernates utilizado para toda a orquestração de containers uma ferramenta que passei a usar muito após conhecer e entender o seu funcionamento
 
 #### Analise Orientada a Objetos
 
+Revisei os meus conhecimentos em análise orientada a objetos, foi mais uma materia de nivelamento onde repassou os principais conceitos da OOP.
+
 #### DevOps e testes Automatizados
 
+Foi bem legal essa materia pude aprofundar na cultura DevOps e conceitos como CI/CD. 
+
+Foi compartilhado algumas ferramentas e formas de implementar e evoluir com Devops em varioa contextos distintos desde empresas de pequeno a grande porte.
+
 #### Arquitetura de Software e Engenharia de Requisitos
+
+Esta matéria foi bem enriquecedora revisei desde a definição á como implementar arquiteturas de software eficazes, considerando requisitos de negócios e de sistema. 
+
+Trouxe varias abordagem tecnicas e praticas  que fazem com que uma arquitetura seja modelada e concebida de forma sustentável e organica
 
 ### Histórico : 
 
