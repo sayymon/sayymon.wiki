@@ -1,3 +1,5 @@
+## Análise e Desenvolvimento de Sistemas
+
 Durante a minha graduação na área de Análise e Desenvolvimento de Sistemas, minha jornada foi marcada por duas fases distintas. Inicialmente, após sair do ensino médio com convicção de minha área de interesse, ingressei na UNIP no primeiro semestre de 2011. Posteriormente, na segunda fase, continuei meu processo de graduação no ENIAC, de 2011 a 2014, nos 2º, 3º, 4º e 5° semestres. Como eu já possuía familiaridade com computadores, redes e até mesmo havia explorado o universo hacker, bem como adquirido noções de linguagens de programação como C#, C++, JavaScript e HTML, meu percurso acadêmico se focou na aplicação prática e no aprofundamento em tecnologia. Isso moldou as habilidades, competências e matérias que estavam envolvidas em meu processo de aprendizado:
 
 ## Habilidades e Competências:
