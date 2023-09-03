@@ -209,6 +209,34 @@ https://www.mindmeister.com/2402218426?t=PTayl2VUid
 
 ### Habilidades e Competências:
 
+#### Habilidade de escolher e implementar metodologias de desenvolvimento adequadas.
+#### Compreensão das diferenças entre abordagens prescritivas e ágeis.
+#### Capacidade de trabalhar eficazmente em equipes ágeis.
+#### Habilidade de escrever código limpo, legível e de alta qualidade.
+#### Competência em aplicar princípios SOLID e padrões de design.
+#### Habilidade em desenvolver interfaces de usuário atraentes e responsivas.
+#### Competência em HTML, CSS e JavaScript.
+#### Experiência com o framework Angular para construção de aplicativos web modernos.
+#### Habilidade em desenvolver a lógica de negócios de aplicativos.
+#### Habilidade em criar e consumir serviços web.
+#### Competência em design de APIs RESTful.
+#### Implementar comunicação cliente-servidor usando protocolo HTTP.
+#### Habilidade em criar casos de teste e realizar testes de unidade, integração e aceitação.
+#### Competência em garantir a qualidade do software por meio de testes em aderencia a piramide de testes.
+#### Conhecimento das melhores práticas de teste de software.
+#### Habilidade em criar, implantar e gerenciar aplicativos em contêineres.
+#### Competência em Docker para empacotamento de aplicativos.
+#### Conhecimento de orquestração de contêineres usando Kubernetes.
+#### Habilidade em analisar requisitos do sistema.
+#### Competência em identificar objetos, relacionamentos e comportamentos.
+#### Experiência na criação de modelos UML detalhados.
+#### Habilidade em automatizar o processo de construção e implantação de software.
+#### Competência em integração contínua e entrega contínua (CI/CD).
+#### Conhecimento de ferramentas e práticas de DevOps.
+#### Habilidade em criar arquiteturas de software eficazes.
+#### Competência em definir requisitos de software de forma precisa.
+#### Conhecimento de princípios de engenharia de requisitos.
+
 ### Matérias Envolvidas:
 
 #### Processos de Software Prescritivos e Ágeis
