@@ -1,4 +1,4 @@
-Durante o meu desenvolvimento profissional senti necessidade de aprofundar alguns conhecimentos relacionados a minha area de Analise e desenvolvimento de Software se expecializando ainda mais em assuntos como engenharia de software e tambem questões de arquitetura
+Durante o meu desenvolvimento profissional, senti a necessidade de aprofundar meus conhecimentos na área de Análise e Desenvolvimento de Software, especializando-me ainda mais em assuntos como Engenharia de Software e questões de arquitetura. Foi um período de crescimento intelectual e prático que enriqueceu significativamente minha base de conhecimento e minhas habilidades profissionais.
 
 ## Engenharia de Software 
 
@@ -193,30 +193,82 @@ Realizamos um projeto de Gestão de Ambiente escolar infantil, onde conseguimos 
 <img width="1431" alt="image" src="https://github.com/sayymon/sayymon/assets/6488266/9db0a469-5025-45b3-a48c-b19b06a433e2">
 
 
-## Arquitetura de Software (UNICIV - 2021 a 2022):
+## Arquitetura de Software 
 
-Minha escolha de fazer uma segunda pós-graduação em Arquitetura de Software foi parte de um propósito profissional da época em ser reconhecido como autoridade em arquitetura, ser alem de um analista e desenvolvedor de software. À medida que minha carreira progredia após a pós-graduação em Engenharia de Software, ficou claro para mim que a arquitetura de software era o proximo passo para que eu fosse capaz de criar sistemas em contextos complexos e de grande escala para atender necessidades e situações ainda mais desafiadoras.
+Minha escolha de fazer uma segunda pós-graduação em Arquitetura de Software na UNICIV de 2021 a 2022 foi parte de um propósito profissional da época em ser reconhecido como autoridade em arquitetura, ser alem de um analista e desenvolvedor de software. 
 
-Minha motivação para essa pós-graduação foi impulsionada pelo desejo de compreender a fundo os princípios subjacentes à concepção de sistemas robustos e escaláveis. Ao mergulhar na Arquitetura de Software, busquei aprender como equilibrar desempenho, segurança, escalabilidade e outros fatores críticos na concepção de sistemas. Além disso, a pós-graduação me proporcionou a oportunidade de explorar abordagens arquiteturais avançadas, como microsserviços e computação em nuvem, que estavam em ascendencia na época.
+À medida que minha carreira progredia após a pós-graduação em Engenharia de Software, ficou claro para mim que a arquitetura de software era o proximo passo para que eu fosse capaz de criar sistemas em contextos complexos e de grande escala para atender necessidades e situações ainda mais desafiadoras.
+
+Minha motivação para essa pós-graduação foi impulsionada pelo desejo de compreender a fundo a parte de arquitetura na idealização e concepção de sistemas robustos e escaláveis.Foi uma experiencia diferente pois estavamos em pandemia e a forma era fazer em EAD
+
+Ao mergulhar na Arquitetura de Software, busquei aprender como equilibrar desempenho, segurança, escalabilidade e outros fatores críticos na concepção de sistemas. Além disso, a pós-graduação me proporcionou a oportunidade de explorar abordagens arquiteturais avançadas, como microsserviços e computação em nuvem, que estavam em ascendencia na época 
+
+### Mind Map
+
+https://www.mindmeister.com/2402218426?t=PTayl2VUid
 
 ### Habilidades e Competências:
 
 ### Matérias Envolvidas:
 
-Processos de Software Prescritivos e Ágeis
-Qualidade de Código Fonte (Clean Code)
-Front-End com Html, CSS, Javascript e Angular
-Desenvolvimento Back-End em Java com Spring Boot
-Tecnologia WebServices e Restfull
-Teste de Software
-Containers : Docker e Kubernetes
-Analise Orientada a Objetos
-DevOps e testes Automatizados
-Arquitetura de Software e Engenharia de Requisitos
+#### Processos de Software Prescritivos e Ágeis
+
+Nesta matéria já estava atuando em times utilizando metodologias de desenvolvimento de software ageis, mas pde reforçar e consolidar abordagens de uso e comparações com o modelo em cascata com o Scrum e Kanban 
+
+Aprendi a analisar as circunstancias e escolher a metodologia apropriada com base no tipo de projeto e nas necessidades da equipe. Revisitei  os princípios da agilidade, como entrega incremental, colaboração interdisciplinar e adaptabilidade.
+
+#### Qualidade de Código Fonte (Clean Code)
+
+Foco principal foi na compreenção dos problemas envolvidos com o desenvolvimento de código sem uso de boas praticas e identificar alguns ant-padrões que acarretam em situações de retrabalho e inviabilidade técnica da solução
+
+Reforçamos questões como escrita de código limpo e de alta qualidade. Revisamos as melhores práticas para tornar o código mais legível, eficiente e fácil de manter. 
+
+Exploramos conceitos como boas práticas de nomenclatura, modularização, princípios SOLID e padrões de design. 
+
+A ênfase estava em escrever código que fosse compreensível não apenas por mim, mas por toda a equipe.
+
+Isso me tornou um profissional referencia nesse tipo de abordagem no time que estava, sempre preocupado com a qualidade do código tal como sua legibilidade para facilitar futuras manutenções e evoluções. 
+
+#### Front-End com Html, CSS, Javascript e Angular
+
+Esta matéria foi tipo um nivelamento de conhecimento sobre desenvolvimento de interfaces de usuário para aplicativos web. 
+
+Foi mais uma revisão de conceitos para criar interfaces usando HTML, CSS e JavaScript. kkk bastante Javascript inclusive 
+
+No finalzinho da materia exploramos o framework Angular v12 na época para a construção de aplicativos SPA web modernos e interativos. 
+
+Foi legal pq tinha experiencia apenas com o AngularJS e acabei aprendendo um pouco mais de Typescript durante esse processo
+
+#### Desenvolvimento Back-End em Java com Spring Boot
+
+Nesta disciplina foi um nivelamento junto com um pouco de apresentação de recursos do Java 11 com o framework Spring Boot para aplicar erevisar alguns conceitos de desenvolvimento web. 
+
+Exploramos conceitos e projeto pratico usando Spring MVC, Spring data, Bean Validation, AOP com Spring Security.
+
+Teve tbm a revisão dos starters e tbm como criar seu proprio starter com spring
+
+Uso dos embedded Servers como o Apache Tomcat e o Undertow com suas respectivas particularidades
+
+#### Tecnologia WebServices e Restfull
+
+Revisei conceitos de serviços web e como eles permitem a comunicação entre diferentes contextos de sistemas. 
+
+Teve uma enfase na arquitetura RESTful, demonstrando as vantagens e problemas evitados ao seguir estritamente os principio de REST que são amplamente uteis na construção de APIs web. Como arquitetura Client-Server, Statelessness, URI convencionada, uso adequado dos métodos HTTP semanticamente, Cache , atributos e mensagens autodescritivas e o conceito de HATEOAS para usabilidade e navegabilidade nos recursos dos microserviços
+
+Agregou bastante no meu processo de adaptação e desenvolvimento de microserviços muito mais coesos e aderentes aos padrões RESTful
+
+#### Teste de Software
+
+#### Containers : Docker e Kubernetes
+
+#### Analise Orientada a Objetos
+
+#### DevOps e testes Automatizados
+
+#### Arquitetura de Software e Engenharia de Requisitos
 
 ### Histórico : 
 
 <img width="787" alt="image" src="https://github.com/sayymon/sayymon/assets/6488266/31a688f8-67ef-4f3c-906f-eb672afb3816">
 
-
-Tenho orgulho e me sinto realizado com as minhas pós-graduações refletem minha paixão por tecnologia e meu compromisso em ser um profissional qualificado e especializado nesses campos em constante evolução. Elas não apenas ampliaram meu conjunto de habilidades, mas também abriram portas para desafios empolgantes e oportunidades de carreira super gratificantes.
+Tenho orgulho e me sinto realizado com as minhas pós-graduações até o momento refletem minha paixão por tecnologia e meu compromisso em ser um profissional qualificado e especializado nesses campos em constante evolução. Elas não apenas ampliaram meu conjunto de habilidades, mas também abriram portas para desafios empolgantes e oportunidades de carreira super gratificantes.
