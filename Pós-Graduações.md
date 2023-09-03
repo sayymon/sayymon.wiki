@@ -10,6 +10,120 @@ Acredito que essa pós-graduação não apenas me equipou com um conjunto mais a
 
 Me manteve atualizado com as tendências e práticas, proporcionando uma base sólida para minha carreira em desenvolvimento de software.
 
+### Habilidades e Competências:
+
+
+### Matérias Envolvidas:
+
+#### Processos de Software
+
+Na época xploramos os processos fundamentais envolvidos no desenvolvimento de software. sobre ciclo de vida de um software, o modelo em cascata e o modelo iterativo, e suas aplicações. 
+
+Também aprendi práticas de gestão de projetos, documentação de processos e como escolher o processo certo para um projeto de software específico conforme as suas caracteristicas. 
+
+Foi essencial para compreender os processos de software e estabelecer uma base sólida para projetos futuros.
+
+#### Engenharia de Requisitos
+
+Esta matéria concentrou-se na captura e gerenciamento eficaz dos requisitos do software. 
+
+Consegui entender e identificar, analisar e documentar os requisitos funcionais e não funcionais de um sistema de software. 
+
+Técnicas de elicitação de requisitos, como entrevistas e workshops, e a importância da comunicação eficaz com os stakeholders. Isso foi fundamental para garantir que os sistemas que eu projetei posteriormente realmente atendessem às necessidades dos usuários finais.
+
+#### Qualidade de Processo de Software
+
+A matéria de qualidade do processo de desenvolvimento de software foi bem legal na época para mudar um pouco o meu pensamento a respeito da qualidade de software. 
+
+Tinha uma visão sobre qualidade lá que o time de QA era o responsável , mais mal sabia que a qualidade deveria estar sendo tratada e aplicada em todas as fases.
+
+Tive contato com modelos de melhoria de processo, como o CMMI (Capability Maturity Model Integration), e práticas para aprimorar a qualidade no desenvolvimento de software. 
+
+A importancia de ter critérios bem definidos e serem passiveis de medição, junto com análise e melhoria contínua para identificar e corrigir deficiências em cada processo.
+
+#### Gestão de Projetos de Software
+
+Aprofundei um pouco nas práticas de gestão de projetos específicas para o desenvolvimento de software. 
+
+Nessa fase estava em ascenção as metodologias ágeis e estudamos técnicas de planejamento, programação, orçamento e controle de projetos de TI. 
+
+Entendi a importancia de lidar com os riscos,processo de alocação recursos eficientemente e a trabalhar com equipes de desenvolvimento. 
+
+Pude entender o que efetivamente um gerente de projeto fazia e o surgimento de alguns papéis como o Scrum Master na época
+
+#### Analise e Modelagem de Negócios
+
+Aqui, foi bem disruptivo para mim, consegui entender a importancia dos aspectos de negócios envolvidos no desenvolvimento de software. 
+
+A excencia de conseguir analisar os processos de negócios envolvidos , identificar oportunidades de automação e criar modelos de negócios mapeando regras e necessidades. 
+
+Me ajudou a ser menos tecnico as vezes e saber alinhar e mitigar possiveis esforços de desenvolvimento, basicamente entendendo na essencia o que é relevante para o cliente final e o proposito de cada software otimizando entregas e a satisfação final do produto entregue.
+
+#### Projeto de Interface de Usuário
+
+Essa matéria foi algo diferente do que esperava, tinha ideia basicamente que iamos ver questões de front design de telas e prototipos e essas coisas, mais foi interessante porque me deu uma perspectiva bem alem disso
+
+Pois quando falamos de interface de usuario estamos falando na verdade de coisas por Ex : um contrato de API ou até uma integração de sistemas tbm se enquadra em definição de interface alem das interfaces convencionais do usuario final através de telas, e até voz tbm
+
+Tive contato com ferramentas como o [EA - Enterprise Architect](https://sparxsystems.com/products/ea/index.html) da Sparx para criar interfaces de usuário intuitivas e eficazes. 
+
+Aprendi a fazer DFDs e Sketch(Esbolso/Protóripos) de interfaces desde definições de contratos a layouts de telas, sites e Apps para dispositivos móveis
+
+Como projetar, fluxos de interação e a importância da usabilidade conceito de UX. 
+
+Me fez repensar como desenvolver sistemas que fossem não apenas funcionais, mas também agradáveis de usar.
+
+#### Projeto de Banco de Dados
+
+Nessa época tecnologias de banco de dados eram muito mais na linha do relacional, e essa matéria foi focada na modelagem de dados, não teve um projeto em si de banco de dados. Mais sim situações onde poderiamos modelar o banco de uma forma especifica boas praticas e situações onde devemos se atentar ao levantar os dados nivel de complexidade e essas coisas durante a modelagem
+
+Aprendi a criar esquemas de banco de dados eficientes com mais foco em garantir a integridade dos dados. 
+
+Na época tbm fui apresentado ao teorema de CAP e conceitos como ACID que foi crucial para a estruturação de sistemas que dependiam de armazenamento de dados confiáveis futuramente em meus projetos.
+
+#### Analise e Projeto Orientado a Objetos
+
+Esta matéria focou no paradigma de programação orientada a objetos aplicada no levantamento de requisitos e como identificar objetos, suas relações e a criar modelos UML (Unified Modeling Language) para representar sistemas através do [EA - Enterprise Architect](https://sparxsystems.com/products/ea/index.html). 
+
+Foi interessante aprender a documentar e modelar dessa forma as iterações das classes com seus métodos, dai sempre ressurgiam assuntos como SOLID e os Design Patterns que revisitava sempre para modelar meus sistemas.
+
+Mas os conceitos base como classe,Objeto,interface,herança, polimorfismo, composição, agregação,abstração, sobreposição e tals já estava bem disseminado na minha mente e no dia a dia o diferencial mesmo foi essa forma de modelar com UML que acabei aprendendo nessa época
+
+#### Métricas de Software
+
+Sobre as métricas de Software tive de entender alguns conceitos de medição e avaliação de software para melhorar a qualidade e a produtividade. 
+
+Na época tinha métricas como APF - Analise de Ponto de Função para projetos com metodologias como Cascata e RUP. Tinha até contagem de linhas de código (LOC), complexidade ciclomática e taxas de erro tempo de desenvolvimento essas coisas. 
+
+Dai comecei a ter contato com a ideia de agilidade e metodos ageis como o Scrum e o Kambam e o ScrumBam 😄 
+
+Nesses ai as métricas pareciam muito vagas para mim na época por não ter vivido isso até o momento, falava de velocidade do time medido por Story Points, dai tinha que pontuar as tarefas que algumas eram chamadas de Histórias. O tal de Lead Time junto com a visão de release.
+
+#### Arquitetura de Software
+
+Essa matéria precursora na minha carreira e evolução profissional, mergulhei em assuntos desde a concepção de arquitetura de software de sistemas complexos a como tornar a solução sempre mais aderente buscando simplecidade e elegancia. 
+
+Entendi que essa era a essencia tornar as coisas simples, interligando cada necessidade com tecnologias que conciliam custo de desenvolvimento manutenção e evolução da solução conforme as necessidades fossem surgindo
+ 
+Aprendi como escolher padrões de arquitetura adequados, a criar diagramas desde componentes, implantação, visão de arquitetura e estrutura composta.
+
+#### Qualidade de Produto de Software
+
+A ideia de garantir a qualidade do produto de software era bem embrionaria e deturbada para a época. 
+
+Tinhamos uma forma de desenvolver software que os testes de software eram uma fase separada do desenvolvimento e garantir qualidade estava ligada a testes integrados , homologação e validação do cliente final, 
+
+A ideia de revisões de código como prática era algo não tão praticado quem geralmente estava responsavel pelo projeto codava e ele mesmo disponibilizada a solução para testes quando achava que estava pronto.
+
+Nessa época conheci conceitos como piramide de testes, TDD e praticas para desde o inicio do desenvolvimento do software realizar as tarefas com confiável e de alta qualidade aos clientes.
+
+### Projeto de Conclusão de Curso
+
+O intuito desse projeto foi agente pegar um cliente real e aplicar todos os conceitos, tecnicas e conhecimentos.
+
+Realizamos um projeto de Gestão de Ambiente escolar infantil, onde conseguimos realizar toda a engenharia do software fazendo entrevistas com a Coordenadora de uma escola chamada Cei Rugrats, mapeamos as oportunidades e os requisitos, desenhamos a solução juntamente a toda a gestão do ciclo de desenvolvimento.
+
+
 ### Histórico : 
 
 <img width="1416" alt="image" src="https://github.com/sayymon/sayymon/assets/6488266/7b7b5c6f-dc3d-4f4a-bb8a-ed02b3a5d371">
