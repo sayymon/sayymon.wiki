@@ -2,7 +2,9 @@
 
 ## Livros que eu Li
 
-Use a Cabeça - SQL, Java e Design Pattern
+- Use a Cabeça - SQL, Java e Design Pattern
+- Clean code - [Robert C. Martin](https://www.amazon.com/Robert-C-Martin/e/B000APG87E/ref=aufs_dp_fta_an_dsk)
+- The Clean coder - [Robert C. Martin](https://www.amazon.com/Robert-C-Martin/e/B000APG87E/ref=aufs_dp_fta_an_dsk)
 
 ## Livros que eu quero ler
 
