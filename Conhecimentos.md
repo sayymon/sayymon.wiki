@@ -2,7 +2,7 @@ Sou uma pessoa vívida por conhecimento, busco continuamente estar aprimorando e
 
 Pensando em como organizar os meus conhecimentos, tive a ideia de separá-los nas seguintes categorias.
 
-- [Engenharia e Tecnologia](./Engenharia e Tecnologia)
+- [Engenharia e Tecnologia]("./Engenharia e Tecnologia")
 - [Ciências Exatas e Naturais]()
 - [Ciências Humanas]()
 - [Ciências Sociais Aplicadas]()
