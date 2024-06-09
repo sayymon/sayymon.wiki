@@ -1,20 +1,20 @@
 # Experiência Profissional
 
-Minha experiência profissional foi marcada por cada fase da minha vida, minha 1ª experiência de trabalho foi junto a minha mãe que na época tinha uma Telemensagem isso dos meus 10 aos 13 anos. 
+Minha experiência profissional foi marcada por cada fase da minha vida, minha 1ª experiência de trabalho foi junto a minha mãe que na época tinha uma [Telemensagem](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#telemensagem-toque-de-cora%C3%A7%C3%B5es-2002---2005) isso dos meus 10 aos 13 anos. 
 
-Depois disso por volta dos meus 15 anos para ajudar o meu tio Ademilson que estava construindo sua casa, meu tio Antonio era o construtor na época me convidou para ajudar e eu como jovem em busca de dinheiro e independencia dos país aceitei para ter uma renda e poder comprar as minhas proprias coisas.
+Depois disso por volta dos meus 15 anos para ajudar o meu tio Ademilson que estava construindo sua casa, meu (tio Antonio)[https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#antonio-obras-2006-2007] era o construtor na época me convidou para ajudar e eu como jovem em busca de dinheiro e independencia dos país aceitei para ter uma renda e poder comprar as minhas proprias coisas.
 
-Após finalizarmos a construção da casa do meu tio já tinha por volta dos meus 16 anos, em paralelo continuava estudando no Ensino médio, e surgiu a oportunidade de um estagio pelo CIEE em uma empresa chamada Dutra máquinas, lá iniciei trabalhando como repositor de loja e por lá que comecei a me interessar e a interagir com sistemas de informação como o ERP(Sistema de Gestão de Recursos Empresariais) o Microsiga e o Proteus, e a conhecer sobre ferramentas e maquinas de varios segmentos como construção, mecanica industria, para serviços muita ferramenta mesmo lembrava de cor o nome de cada uma com o código inclusive.
+Após finalizarmos a construção da casa do meu tio já tinha por volta dos meus 16 anos, em paralelo continuava estudando no Ensino médio, e surgiu a oportunidade de um estagio pelo CIEE em uma empresa chamada (Dutra máquinas)[https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#dutra-maquinas-2008-2010], lá iniciei trabalhando como repositor de loja e por lá que comecei a me interessar e a interagir com sistemas de informação como o ERP(Sistema de Gestão de Recursos Empresariais) o Microsiga e o Proteus, e a conhecer sobre ferramentas e maquinas de varios segmentos como construção, mecanica industria, para serviços muita ferramenta mesmo lembrava de cor o nome de cada uma com o código inclusive.
 
-Quando completei meus 17 anos na época fazendo o Enem comecei a procurar por faculdades na área de análise e desenvolvimento de Sistemas, com a nota do Enem comecei a cursar ADS na Unip isso já com 18 anos e no primeiro semestre consegui uma oportunidade para trabalhar em uma Fabrica de Software chamada Meta.
+Quando completei meus 17 anos na época fazendo o Enem comecei a procurar por faculdades na área de análise e desenvolvimento de Sistemas, com a nota do Enem comecei a cursar ADS na Unip isso já com 18 anos e no primeiro semestre consegui uma oportunidade para trabalhar em uma [Fabrica de Software chamada Meta](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#meta-consultoria-de-software-2010-2012).
 
 Na Meta eu agarrei com unhas e dentes aquela oportunidade lá eu comecei a trabalhar com uma linguagem de programação chamada Informix-4gl do qual aprendi durante um curso ministrado na propria faculdade e comecei a minha jornada profissional na area de programação.
 
-Após alguns projetos na Vivo e principalmente na Porto Seguro já tinha dominio da profissão de desenvolvedor e ánalise de Sistemas nessa época já estava para se formar em ADS pelo ENIAC, recebi a proposta da Porto Seguro para trabalhar no CDS(Centro de Desenvolvimento de Software), após o CDS ser extinto fui para o time de sistemas do qual atuei por um bom tempo em projetos e iniciativas trabalhando como Analista e Lider técnico relacionadas ao ramo de Seguro de Automóveis utilizando as tecnologias e frameworks do ecossistema Java.
+Após alguns projetos na Vivo e principalmente na Porto Seguro já tinha dominio da profissão de desenvolvedor e ánalise de Sistemas nessa época já estava para se formar em ADS pelo ENIAC, recebi a proposta da [Porto Seguro para trabalhar no CDS(Centro de Desenvolvimento de Software)](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#cds), após o CDS ser extinto fui para o [time de sistemas](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#sistemas-automovel) do qual atuei por um bom tempo em projetos e iniciativas trabalhando como Analista e Lider técnico relacionadas ao ramo de Seguro de Automóveis utilizando as tecnologias e frameworks do ecossistema Java.
 
-Após atuar em times de DevSecOps e implementar todo um processo de automação de qualidade junto a um Time de QA's. Trabalhei em um projeto distuptivo e bem desafiador do qual como Engenheiro de Software fiz as devidas entregas com excelencia e qualidade. 
+Após atuar em times de [DevSecOps](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#sistemas-automovel) e implementar todo um processo de automação de qualidade junto a um [Time de QA's](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#time-de-qualidade-de-software). Trabalhei em um projeto distuptivo e bem desafiador do qual como Engenheiro de Software fiz as devidas entregas com excelencia e qualidade. 
 
-Contudo tive alguns conflitos com um gestor especifico do qual não estava sendo interessante trabalhar com ele devido questões de conduta ética e objetivos do mesmo, decidi me aventurar no mercado motivado por essa necessidade mudança de cultura e fazer do meu trabalho algo que realmente ajudasse e impactasse a vida de outras pessoas encontrei na Hotmart esse propósito além das questões tecnologicas que me encantaram.
+Contudo já trabalhando no [System Team e em paralelo apoiando a Qualidade Auto 2.0](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#system-team-e-qualidade-auto-20), tive alguns conflitos com um gestor especifico do qual não estava sendo interessante trabalhar com ele devido questões de conduta ética e objetivos do mesmo, decidi me aventurar no mercado motivado por essa necessidade mudança de cultura e fazer do meu trabalho algo que realmente ajudasse e impactasse a vida de outras pessoas encontrei na Hotmart esse propósito além das questões tecnologicas que me encantaram.
 
 ## Telemensagem Toque de Corações (2002 - 2005)
 
@@ -127,3 +127,20 @@ Dizer isso que o sistema não estava estável e demonstrar inclusive, pode ter m
 Isso me incomodou e fez com que eu realmente procurasse outras oportunidades, pois a convivencia e o ambiente não estavam mais me fazendo bem, pois o coordenador da época era irredutivel e extremamente tóxico com os seus liderados.
 
 ## Hotmart (2021)
+
+### Squad Switch 
+
+Nessa Squad tive contato com os primeiros sistemas da Hotmart, sendo eles a plataforma do Vulcano do qual precisei trabalhar em otimizações de algumas api's Java com Spring Boot que consultavam uma base em MySQL
+
+Trabalhei tambem em tarefas relacionadas ao Hotmart Developers, aprendendo como funcionava o Gateway em Kong e processo de autenticação utilizando um token JWT personalizado por um portal de credenciais.
+
+### API Foundation
+
+Dentro da Squad de API Foundation trabalhamos na otimização de API's Core do Produto do Hotmart Developers, no caso as APIs de vendas e assinaturas, das quais fizemos um trabalho utilizando arquitetura Hexagonal e utilizando das versões mais recentes do Spring na época junto com o conceito de API First utilizando o OpenAPI como base.
+
+### Foundation Components
+
+No time de foundation components tive a oportunidade de trabalhar no projeto chamado Notification Center, do qual trabalhei nas frentes de criação do modulo de preferencias, e posteriormente atuei na evolução do Motor de envio das notificações via Push Mobile e Feed de notificações e módulo de gerenciamento das notificações.
+
+Junto ao time acompanhei a evolução do produto do WhatsApp e E-mail participando nas revisões de código e na idealização de tarefas para migração da estrutura On-premise para Cloud junto a Meta.
+
