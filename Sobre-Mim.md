@@ -170,7 +170,7 @@ Na época não tínhamos facilidades de transporte de aplicativos, e tinha acaba
 
 Nesta época durante a faculdade reforcei conhecimentos de orientação a objetos, tive materias de engenharia de software, análise de requisitos, banco de dados, portfólios onde aplicamos o conhecimento adquirido. Foi uma experiência acadêmica muito satisfatória que me habilitou a evoluir na área de Análise e desenvolvimento de Sistemas
 
-#### (Porto Seguro) 2º Trabalho Formal Análise e Desenvolvimento de Sistemas
+### (Porto Seguro) 2º Trabalho Formal Análise e Desenvolvimento de Sistemas
 
 Durante a minha formação de Analise e Desenvolvimento de Sistemas, fui contratado pela Porto Seguro em meados de 2013. Foi meu primeiro reconhecimento financeiro representativo neste momento, fiquei extremamente feliz e engajado na área que havia optado.
 CDS - Centro de Desenvolvimento de Software
