@@ -8,6 +8,12 @@ Como Hobies eu gosto de estudar e fussar em coisas relacionadas a tecnologia, al
 
 Acompanho frequentemente noticias sobre o mundo de finanças, inclusive sou investidor desde 2010. Fazendo investimentos diversos e sempre evoluindo minhas carteiras de investimentos em busca dos meus objetivos financeiros. 
 
+Mas abaixo organizei como se fosse um diario as fases da minha vida : 
+
+- [Origem](https://github.com/sayymon/sayymon/wiki/Sobre-Mim#Origem)
+- [Infância](https://github.com/sayymon/sayymon/wiki/Sobre-Mim#inf%C3%A2ncia)
+- [Adolescencia](https://github.com/sayymon/sayymon/wiki/Sobre-Mim#adolesc%C3%AAncia)
+- [Vida Adulta](https://github.com/sayymon/sayymon/wiki/Sobre-Mim#vida-adulta)
 
 ## Origem
 
@@ -15,7 +21,7 @@ Nasci no Brasil na cidade de São Paulo no município de Guarulhos no dia 11 de 
 
 Vivi minha infância na casa dos meus pais na rua Particular antigo número 16 atual 34 em Guarulhos no bairro Jardim Presidente Dutra.
 
-Fui uma criança muito amada e cuidada pelos meus pais, minha mãe e meu pai fizeram de tudo e mais um pouco para que eu pudesse ter condições de ser uma pessoa íntegra com caráter e que se desenvolvesse como um adulto responsável e audacioso. 
+Fui uma criança muito bem cuidada pelos meus pais, minha mãe e meu pai fizeram o possível conforme as suas condições para que eu pudesse ter condições de ser uma pessoa íntegra com caráter e que se desenvolvesse como um adulto responsável e dedicado. 
 
 ## Infância
 
@@ -27,7 +33,7 @@ Meu processo de alfabetização se deu inicio nesta época 1995-1997 do qual fui
 
 Por volta do ano de 1998 com 5-6 anos onde já sabia ler e escrever
 
-Nesta época estudava em uma escola particular chamada Margarida Maria localizada no bairro , lá fazia aulas de Judô e me divertia com os amiguinhos jogando futebol ou brincando de "pega-pega" e outras brincadeiras da época
+Nesta época estudava em uma escola particular chamada Margarida Maria localizada no bairro Jardim presidente dutra em Guarulhos, lá fazia aulas de Judô e me divertia com os amiguinhos jogando futebol ou brincando de "pega-pega" e outras brincadeiras da época
 
 ### 1º Videogame(Master System)
 
@@ -39,12 +45,13 @@ Aos 7 anos fui para o 1º ano do ensino fundamental na escola E.E Zilda Romeiro 
 
 ### Interesse pelo mundo da tecnologia
 
-Por volta dos anos 2000 vivenciei alguns acontecimentos como o bug do milênio que despertou  um interesse pelo mundo da tecnologia. 
+Por volta dos anos 2000 vivenciei alguns acontecimentos como o bug do milênio que despertou um interesse pelo mundo da tecnologia, lembro passando na Tv e um video de fundo com varios programadores trabalhando e achei aquilo legal. 
 
 ### 2º Video Game(Super Nintendo)
 
 Nesta época ganhei o Super Nintendo do qual me diverti muito com jogos épicos como Super Mario World, Super Street Fighter Challenger Edition, Ultimate Mortal Kombat 3, Donkey Kong Country, Fzero, Top Gear, 
-Escotismo(Lobinho)
+
+### Escotismo(Lobinho)
 
 Também fui escoteiro na Base Aérea de Guarulhos em Cumbica por volta de 2 anos, onde tive contato com a natureza e alguns princípios que carrego comigo como respeito ao próximo e a natureza e deixar onde você passa sempre melhor do que encontrou
 
@@ -69,15 +76,15 @@ Na época não tínhamos entregas acessíveis, ia buscar peças na Santa Ifigên
 
 Me identifiquei com a área de programação por volta do ano de 2006 e comecei estudar mais a fundo e pesquisar sobre algumas linguagens de programação como C,Pascal e visual basic onde iniciei minha formação como Programador de Sistemas.
 
-Em 2007 fiz meu primeiro curso oficial de programação no Senac de Jurubatuba em SP o Microsoft E2B, onde iniciei o aprendizado do paradigma de programação orientado a objetos, do qual fiquei mais vislumbrado pelo universo de programação na época utilizando o C# com o visual studio 2003.
+Em 2007 fiz meu primeiro curso oficial de programação no Senac de Jurubatuba em SP o Microsoft Students to Business, onde iniciei o aprendizado do paradigma de programação orientado a objetos, do qual fiquei mais vislumbrado pelo universo de programação na época utilizando o C# com o visual studio 2003.
 
 Era um garoto muito comunicativo, determinado e até popular na escola, tive minhas primeiras namoradas entre a 4ª a 7ª série, na época era só beijinhos mesmo, na hora do recreio e na hora da saída, minhas primeiras cartinhas e paixonites foram nessa época.
 
 ### 3º Video Game (Playstation)
 
-Em paralelo nas horas vagas continuei jogando videogames, nesta época ganhei o playstation fat que herdei de um primo, onde também joguei muitos jogos épicos como The king of Fighter, Crash Bandicoot, Syphon Filter, Winning Eleven entre outros
+Em paralelo nas horas vagas continuei jogando videogames, nesta época ganhei o playstation fat que herdei de um primo Marcos, onde também joguei muitos jogos épicos como The king of Fighter, Crash Bandicoot, Syphon Filter, Winning Eleven entre outros
 
-Ainda sobre games que marcaram a época o Kof 2002 era febre em todas as esquinas em barzinhos agente tirava os contras com amigos e se destacava quem tinha mais habilidade em combos e estratégias de luta, do qual sempre gostei.
+Ainda sobre games que marcaram a época o Kof 2002 era febre em todas as esquinas em barzinhos a gente tirava os contras com amigos e se destacava quem tinha mais habilidade em combos e estratégias de luta, do qual sempre gostei.
 
 ## Adolescência
 
@@ -94,10 +101,10 @@ Nesta época acompanhei as primeiras comunidades de programação Java, não ent
 ### Ensino médio
 
 Por volta de 2008 fui estudar em outra escola chamada E.E Antonio Pratici ainda em Guarulhos no bairro Inocoop. Meu primeiro ano foi no período da manhã e não foi dos melhores, a mudança de escola me fez regredir em relação aos estudos pouco aproveitei, pois não tinha capacidade de concentração por ter sempre estudado no período da tarde toda a minha trajetória escolar, me tornei um adolecente mais recluso, até tímido e inacessível por outros e me isolava de novas amizades, foi uma das piores fases da minha adolescência.
-4º Video Game (Playstation 2)
+
+### 4º Video Game (Playstation 2)
 
 Foi um videogame do qual estava menos sociável, poucos amigos nesta época comprei o playstation 2 com meu próprio dinheiro, onde também joguei muitos jogos épicos e nostálgicos Good of War, GTA San Andreas, PES 2009, e as coletanias de KOF do qual treinava para os contras nos fliperamas
-
 
 ### Trabalho formal (Jovem Aprendiz)
 
@@ -122,14 +129,15 @@ Ela sempre me incentivou e acreditou em mim de forma a me fazer querer ser profi
 
 ### Formatura Ensino Médio
 
-Me formei no ensino médio, foi uma conquista para a época e me deu mais confiança para iniciar a graduação. Em paralelo saiu a nota do Enem do qual consegui apenas a bolsa de 50%
+Me formei no ensino médio, foi uma conquista para a época e me deu mais confiança para iniciar a graduação. Em paralelo saiu a nota do Enem do qual consegui a bolsa de 50%
 
 ### (UNIP) Faculdade Analise Desenvolvimento de Sistemas
+
 Iniciei o curso de Análise e desenvolvimento de sistemas da faculdade UNIP-SP no município da Vila Guilherme onde ainda trabalhava como repositor de loja de ferramentas.
 
 Minha futura esposa na época ainda namorada, acompanhou toda a minha ascensão para a faculdade e profissionalização na área de TI, ela já cursava pedagogia no 3° semestre em uma faculdade em Guarulhos , minha mãe na época fazia marmitas com peso de ~= 2kg para suprir minha demanda porque almoçava durante o período de trabalho e jantava antes de ir para faculdade.
 
-No 1º Semestre tive matérias como estatística, sistemas operacionais , Tanenbaum clássico
+No 1º Semestre tive [matérias como estatística, sistemas operacionais , Tanenbaum clássico](https://github.com/sayymon/sayymon/wiki/Gradua%C3%A7%C3%A3o#unip)
 
 
 ### (Meta IT) 1º Trabalho formal como Programador
@@ -150,7 +158,7 @@ Atuei fazendo batches de leitura de dados de antenas da Vivo no escritório da V
 
 Me destaquei pela agilidade e assertividade em construir algoritmos naquela linguagem não tão conhecida mais utilizada por empresas grandes da época, fui alocado para um projeto na Porto Seguro Cia LTDA, para um projeto de precificação de Seguros de Automóvel por empresa, na época o Itaú Seguros estava sendo incorporado à Porto Seguradora juntamente com a Azul seguros.
 
-#### (Eniac) Análise e Desenvolvimento de Sistemas
+#### (Eniac) [Análise e Desenvolvimento de Sistemas](https://github.com/sayymon/sayymon/wiki/Gradua%C3%A7%C3%A3o#an%C3%A1lise-e-desenvolvimento-de-sistemas)
 
 Durante o 2º semestre minha bolsa do Prouni saiu para uma faculdade de Guarulhos chamada Eniac no curso de Análise e desenvolvimento de Sistemas, fiquei muito feliz e gratificado. E neste período fiquei mais próximo da minha atual namorada e futura esposa a faculdade ficava uma ao lado da outra, ela chegava mais cedo na época trabalhava em um hospital no centro de Guarulhos.
 
@@ -172,8 +180,8 @@ Nesta época durante a faculdade reforcei conhecimentos de orientação a objeto
 
 ### (Porto Seguro) 2º Trabalho Formal Análise e Desenvolvimento de Sistemas
 
-Durante a minha formação de Analise e Desenvolvimento de Sistemas, fui contratado pela Porto Seguro em meados de 2013. Foi meu primeiro reconhecimento financeiro representativo neste momento, fiquei extremamente feliz e engajado na área que havia optado.
-CDS - Centro de Desenvolvimento de Software
+Durante a minha formação de Analise e Desenvolvimento de Sistemas, fui contratado pela Porto Seguro em meados de 2013. Foi meu primeiro reconhecimento financeiro representativo neste momento, fiquei extremamente feliz e engajado na área que havia sido direcionado o incrivel
+CDS - Centro de Desenvolvimento de Software.
 
 #### Informix 4gl
 
