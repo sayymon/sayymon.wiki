@@ -1,3 +1,14 @@
+Sou um cara familia, dedicado aos meus principios e valores dos quais fazem parte de mim e das minhas atitudes.
+
+Na minha Carreira profissional sou motivado por desafios, principalmente relacionados com tecnologia e coisas disruptivas das quais me sinto orgulhoso em fazer parte. 
+
+Na minha vida pessoal o que mais gosto é de estar com a minha familia seja passeando, brincando com as minhas filhas e esposa, viajando jogando video game atividades que conseguimos fazer juntos.
+
+Como Hobies eu gosto de estudar e fussar em coisas relacionadas a tecnologia, além de ver videos aleatórios principalmente Makers e de Inovações de tecnologia. 
+
+Acompanho frequentemente noticias sobre o mundo de finanças, inclusive sou investidor desde 2010. Fazendo investimentos diversos e sempre evoluindo minhas carteiras de investimentos em busca dos meus objetivos financeiros. 
+
+
 ## Origem
 
 Nasci no Brasil na cidade de São Paulo no município de Guarulhos no dia 11 de dezembro do ano de 1992 às 13:53 minutos.
