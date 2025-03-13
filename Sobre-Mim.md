@@ -396,4 +396,13 @@ Ainda na Porto Seguro, falei com o meu antigo coordenador que sem dúvidas foi u
 
 No outro dia fui lá de cabeça erguida e muita gratidão por tudo o que aprendi e construi naquela empresa, fiz a minha carta de demissão. Neste dia lembro que até chorei ao sair do carro com o crachá na mão para entregar ao RH, e foi isso cheguei lá fiz o processo de demissão entreguei a minha maquina e me despedi das pessoas que estavam lá pessoalmente, a maioria estava em Home então não tive muito contato.
 
-#### Inicio na Hotmart
+### Hotmart
+
+A Hotmart eu conheci através de um PodCast que a Alura fez e que o Matador(Marco Aurélio) falava com muito Love e conhecimento do dia a dia na Hotmart, lembro dele comentar das tecnologias e magia de trabalhar com autonomia e Liberdade que isso era os mantras deles e eles tinham isso em sua cultura, e que usavam a stack da AWS e já estavam bem avançados em Cloud falando dos serviços e desafios de uma forma muito cativante de falar que me encantou.
+
+Quando comecei a trabalhar na Hotmart, participei de um processo de desafio de Onboard com outros Troppers.
+
+Precisavamos criar e cadastrar um infoproduto na plataforma da Hotmart e compartilhar a experiencia e ferramentas que utilizamos.
+
+Foi muito legal e aprendi muito com esse processo em paralelo estava a conhecer meu novo time e sistemas que iria passar a trabalhar.
+
