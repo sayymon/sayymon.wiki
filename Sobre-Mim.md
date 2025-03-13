@@ -4,7 +4,7 @@ Na minha Carreira profissional sou motivado por desafios, principalmente relacio
 
 Na minha vida pessoal o que mais gosto é de estar com a minha familia seja passeando, brincando com as minhas filhas e esposa, viajando jogando video game atividades que conseguimos fazer juntos.
 
-Como Hobies eu gosto de estudar e fussar em coisas relacionadas a tecnologia, além de ver videos aleatórios principalmente Makers e de Inovações de tecnologia. 
+Como Hobies eu gosto de estudar e fuçar em coisas relacionadas a tecnologia, além de ver videos aleatórios principalmente Makers e de Inovações de tecnologia. 
 
 Acompanho frequentemente noticias sobre o mundo de finanças, inclusive sou investidor desde 2010. Fazendo investimentos diversos e sempre evoluindo minhas carteiras de investimentos em busca dos meus objetivos financeiros. 
 
@@ -334,4 +334,66 @@ Chegou a hora de conhecer minha segunda filha 16/02/2019, Nicolly Barros dos San
 
 #### Python
 
-Fiquei um bom tempo em casa por ter juntado licença paternidade mais férias e mais um período que tinha de banco de horas da época, pude ficar praticamente os 2 primeiros meses junto da minha nova pequena e dando muito atenção para a Gaby principalmente, pude estudar bastante na época conheci mais sobre Python e frameworks do seu ecossistema como o Flask,DJango, Pandas e o Jupyter do qual fiquei vislumbrado pelas inúmeras libs disponíveis e comunidade do Python e aplicabilidade a Machine Lean e Ciência de Dados.
+Fiquei um bom tempo em casa por ter juntado licença paternidade mais férias e mais um período que tinha de banco de horas da época, pude ficar praticamente os 2 primeiros meses junto da minha nova pequena e dando muito atenção para a Gaby principalmente, pude estudar bastante na época conheci mais sobre Python e frameworks do seu ecossistema como o Flask,DJango, Pandas e o Jupyter do qual fiquei vislumbrado pelas inúmeras libs disponíveis e comunidade do Python e aplicabilidade a Machine Learning e Ciência de Dados.
+
+#### 2ª ideia de APP (mapa de conhecimentos)
+
+Nessa Época 2019 fiz o meu primeiro curso sobre Machine Learning na epoca pela Alura, tive o primeiro contato com o Jupiter Notebook que instalavamos e conseguiamos rodar varios códigos em Python fazer analises que me gerou alguns insigths
+
+Pensei em um projeto que pudesse mapear o que precisamos aprender para uma profissão ou para fazer uma tarefa especifica seja da mais simples a mais complexa.
+
+#### Pandemia do Corona Virus(COVID 19)
+
+Nessa época começou todo o processo de isolamento para as pessoas não serem infectadas, porem com o aumento de mortes foram aumentando as restrições e a Porto Seguro na época tambem fez as movimentações com os seus funcionarios e eu passei a trabalhar em Home Office desde então
+
+Foi um processo adaptativo tanto para mim quanto para minha esposa e filhas, pois a partir daquele momento o meu local de trabalho se tornou minha casa e eu passei a ter um lugar fixo com o meu ambiente de trabalho, reuniões atraz de reuniões marcavam o meu dia e como programador e lider de sistemas tinha que dar conta de atender as demandas evoluir os sistemas entre outras coisas do meu dia a dia de trabalho como Analista de Sistemas, Programador. Ao sair do trabalho estava ali com a minha esposa filhas integrados a minha rotina.
+
+Consegui aproveitar muito bem essa fase tive a oportunidade de ver a minha filha Nicolly crescendo e se desenvolvendo diferente do que aconteceu com a Gaby que fui mais ausente devido projetos desafiadores que tive.
+
+#### Qualidade Auto
+
+Por ser uma referencia tecnica e de processos dentro da Porto Seguro relacionados a DevSecOps e cultura de agilidade e qualidade fui convidado em atuar em uma Squad do time de Qualidade que tinha como foco evoluir a maturidade dos sistemas em Testes automatizados.
+
+Trabalhei com o Alberto um QA na epoca muito ponta firme com genuino interesse em aprender e evoluir, conseguimos construir um portal da qualidade juntos e automatizar varios fluxos de negócio otimizando e cobrindo de forma funcional varias features que demandavam esforços de varios testers e foi bem bacana a experiencia e conhecimento adiquirido em tecnologias como selenium, Tymeleaf e BDD.
+
+#### System Team e Qualidade Auto 2.0
+
+Essa fase foi derradeira na minha trajetória dentro da Porto Seguro, tem mais detalhes [aqui](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional#system-team-e-qualidade-auto-20)
+
+Foi uma fase bem dificil de lidar, tanto no aspecto pessoal quanto profissionalmente. Que geraram reflexos e gatilhos mentais que mudaram um pouco o profissional e algumas atitudes mais proativas que sempre tive.
+
+Nesta epoca passei a avaliar outras oportunidades e até um mercado diferente do de seguros para que eu pudesse mudar de ares.
+
+Pois estava em um nivel de stress que já não tinha o mesmo prazer em trabalhar naquele tipo de ambiente e até em estar com a minha familia, passei a ficar cada vez mais recluso e não me importar com as pessoas. Entrei em um isolamento pessoal devido a essa situação profissional que me ocorreu, pois diferente de outras situações onde é normal ocorrer problemas e discordancias no ambiente de trabalho mas não conseguia dissernir e separar as coisas pois já estava cerca de dois anos em HomeOffice e a minha casa que era o meu refugio se tornou um lugar onde os problemas me consumiam e foi desencadeando problemas como dificuldade de dormir, problemas com postura e dores articulares.
+
+#### Quiropraxia
+
+A Quiropraxia foi um processo que me ajudou muito a aprender desde a dormir em uma posição que não prejudique a minha coluna até em como respirar, importancia de se exercitar Drª Megy,  me tratou por cerca de 8 meses e me incentivou a iniciar o processo de fortalecimento muscular para sofrer menos com as longas jornadas de trabalho sentado.
+
+#### Academia
+
+E lá fui fiz a inscrição na academia Em Corpo no bairro do Inocoop, sempre passei em frente dessa academia e certo dia fui lá e me inscrevi. 
+
+Profª Maria me passou a minha primeira série de treino, já habia mais de 10 anos que não treinava. Na verdade treinei quando tinha uns 17/18 anos logo antes de conhecer a Kelly, mas depois disso não tinha retornado aos treinos.
+
+Compartilhei que trabalho sentado e que precisava fazer um fortalecimento principalmente dos musculos do pescoço como o trapézio e musculos das costas e peitoral para manter uma postura mais ereta
+
+#### Saida da Porto Seguro
+
+Foi um processo bem intenso. Na época já havia sido procurado pelo meu atual gerente que já havia conversado comigo compartilhando que o Cordenador de Sistemas do Auto 2.0 estava incomodado e irredutivel em ser contrariado pelo trabalho que estavamos fazendo em relação a qualidade que apontar falhas em decisões dele não era o que ele esperava do nosso trabalho e que deveriamos ajustar as automações para funcionar mesmo que os sistemas apresentassem erros, meio que enxugando gelo, não tinha condições daquilo dar certo uma vez que as dividas tecnicas, bugs e instabilidade do sistema era constante e ele repassava que estava tudo bem sendo que todos que ali trabalhando sabiam que estava com diversos problemas que já haviamos pontuado através dos testes e metricas de qualidade que implantamos e ele não atuava para endereça-los e sanar de forma efetiva sem mascarar os principais problemas tecnicos e de arquitetura que tinha na epoca, pois ele estava mais interessado em manter a reputação da consultoria que ele tinha contratado ao invés de entregar a modernização dos sistemas Automóvel com o Auto 2.0.
+
+Iniciei aplicando para vagas em outras empresas como a BV, Mercado Livre e Hotmart
+
+Após passar nas 3 tive essa decisão a tomar.
+
+Na BV teria em torno de 30% a mais de salario do que as outras 2, porem trabalhando na area de qualidade como Tech Lead em QA implantando cultura de qualidade automações e evoluindo a maturidade dos sistemas
+
+No Mercado Livre era para trabalhar com java dando manutenção em alguns sistemas Legado usando EJB e Struts, que precisariam ser migrados. Fiquei com receio de ficar defasado e passar por um processo que já estava passando na Porto de migração de sistemas Legados.
+
+Hotmart empresa de um ramo de negócio disruptiva de Marketing Digital, Unicornio brasileira com stack de tecnologia totalmente inovadora. E com uma cultura invejável com pilares e mantras muito empolgantes e motivadores, porem com uma remuneração menor do que as duas, mas com uma flexibilidade maior em relação a horarios e tendencia a me proporcionar menos estress
+
+Ainda na Porto Seguro, falei com o meu antigo coordenador que sem dúvidas foi um dos melhores o Renato Pftzenmeir compartilhei que já estava decidido em sair e tambem comuniquei o coordenador que estava substituindo ele pois ele tinha ido para o Porto Bank. Fiz aquele email emplematico agradescendo a todos com que trabalhei.
+
+No outro dia fui lá de cabeça erguida e muita gratidão por tudo o que aprendi e construi naquela empresa, fiz a minha carta de demissão. Neste dia lembro que até chorei ao sair do carro com o crachá na mão para entregar ao RH, e foi isso cheguei lá fiz o processo de demissão entreguei a minha maquina e me despedi das pessoas que estavam lá pessoalmente, a maioria estava em Home então não tive muito contato.
+
+#### Inicio na Hotmart
