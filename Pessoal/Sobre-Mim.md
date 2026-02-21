@@ -122,9 +122,9 @@ No meu 3º Ano de ensino médio já havia escolhido o curso da minha graduação
 
 ## Vida Adulta
 
-### Kelly Barros Pereira
+### [[Kelly Barros Pereira]]
 
-Ano 2010 mal sabia mais havia conhecido a mulher que na época era uma menina, que me faria a se tornar um homem em todos os sentidos, conheci alguns sentimentos sensações e vivi algo tão profundo, único e genuíno que me fez potencializar o amadurecimento pessoal enfrentei meus pais, pois não reconheciam a mulher incrível que ela sempre foi para mim.
+Ano **2010** mal sabia mais havia conhecido a mulher que na época era uma menina, que me faria a se tornar um homem em todos os sentidos, conheci alguns sentimentos sensações e vivi algo tão profundo, único e genuíno que me fez potencializar o amadurecimento pessoal enfrentei meus pais, pois não reconheciam a mulher incrível que ela sempre foi para mim.
 Ela sempre me incentivou e acreditou em mim de forma a me fazer querer ser profissionalmente alguém relevante e que conseguisse ganhar bem financeiramente para que a gente futuramente construísse uma família.
 
 ### Formatura Ensino Médio
@@ -140,23 +140,23 @@ Minha futura esposa na época ainda namorada, acompanhou toda a minha ascensão 
 No 1º Semestre tive [matérias como estatística, sistemas operacionais , Tanenbaum clássico](https://github.com/sayymon/sayymon/wiki/Gradua%C3%A7%C3%A3o#unip)
 
 
-### (Meta IT) 1º Trabalho formal como Programador
+### [[Meta IT]] - 1º Trabalho formal como Programador
 
-#### Informix 4gl
+#### [[Informix 4gl]]
 
-Surgiu uma oportunidade para trabalhar com uma linguagem de programação chamada Informix 4gl em uma consultoria chamada Meta IT, fiz todo o curso processo seletivo da época me destaquei passei nos processos seletivos. 
+Surgiu uma oportunidade para trabalhar com uma linguagem de programação chamada [[Informix 4gl]] em uma consultoria chamada [[Meta IT]], fiz todo o curso processo seletivo da época me destaquei passei nos processos seletivos. 
 
-#### SQL
+#### [[SQL]]
 
-Era uma linguagem simples procedural e estruturada, tive meu contato com banco de dados e SQL nessa época aprendi fazer queries complexas e tive as minhas primeiras entregas de código ainda em ftp compilando programas que eram implantados por um controlador de versão chamado pvcs. 
+Era uma linguagem simples procedural e estruturada, tive meu contato com [[Banco de Dados]] e [[SQL]] nessa época aprendi fazer queries complexas e tive as minhas primeiras entregas de código ainda em ftp compilando programas que eram implantados por um controlador de versão chamado pvcs. 
 
 #### Vivo
 
 Atuei fazendo batches de leitura de dados de antenas da Vivo no escritório da Vila Olímpia em SP
 
-#### Porto Seguro
+#### [[Porto Seguro]]
 
-Me destaquei pela agilidade e assertividade em construir algoritmos naquela linguagem não tão conhecida mais utilizada por empresas grandes da época, fui alocado para um projeto na Porto Seguro Cia LTDA, para um projeto de precificação de Seguros de Automóvel por empresa, na época o Itaú Seguros estava sendo incorporado à Porto Seguradora juntamente com a Azul seguros.
+Me destaquei pela agilidade e assertividade em construir algoritmos naquela linguagem não tão conhecida mais utilizada por empresas grandes da época, fui alocado para um projeto na [[Porto Seguro]] Cia LTDA, para um projeto de precificação de Seguros de Automóvel por empresa, na época o Itaú Seguros estava sendo incorporado à Porto Seguradora juntamente com a Azul seguros.
 
 #### (Eniac) [Análise e Desenvolvimento de Sistemas](https://github.com/sayymon/sayymon/wiki/Gradua%C3%A7%C3%A3o#an%C3%A1lise-e-desenvolvimento-de-sistemas)
 
@@ -178,9 +178,9 @@ Na época não tínhamos facilidades de transporte de aplicativos, e tinha acaba
 
 Nesta época durante a faculdade reforcei conhecimentos de orientação a objetos, tive materias de engenharia de software, análise de requisitos, banco de dados, portfólios onde aplicamos o conhecimento adquirido. Foi uma experiência acadêmica muito satisfatória que me habilitou a evoluir na área de Análise e desenvolvimento de Sistemas
 
-### (Porto Seguro) 2º Trabalho Formal Análise e Desenvolvimento de Sistemas
+### [[Porto Seguro]] - 2º Trabalho Formal Análise e Desenvolvimento de Sistemas
 
-Durante a minha formação de Analise e Desenvolvimento de Sistemas, fui contratado pela Porto Seguro em meados de 2013. Foi meu primeiro reconhecimento financeiro representativo neste momento, fiquei extremamente feliz e engajado na área que havia sido direcionado o incrivel
+Durante a minha formação de Analise e Desenvolvimento de Sistemas, fui contratado pela [[Porto Seguro]] em meados de **2013**. Foi meu primeiro reconhecimento financeiro representativo neste momento, fiquei extremamente feliz e engajado na área que havia sido direcionado o incrivel
 CDS - Centro de Desenvolvimento de Software.
 
 #### Informix 4gl
@@ -191,9 +191,9 @@ Participei de alguns projetos de migração de sistemas desenvolvidos com lingua
 
 #### Java EE
 
-Posteriormente onde já estava proficiente e atuante em programação orientada a objetos com Java 6 utilizando  os frameworks da época JSF,JSP,Struts utilizando de algumas IDE’s populares da época como o RAD da IBM na faculdade usava o Netbeans mas sempre preferi o Eclipse.
+Posteriormente onde já estava proficiente e atuante em [[Orientação a Objetos|programação orientada a objetos]] com [[Java]] 6 utilizando  os frameworks da época JSF,JSP,Struts utilizando de algumas IDE’s populares da época como o RAD da IBM na faculdade usava o Netbeans mas sempre preferi o Eclipse.
 
-As arquiteturas da época se baseavam em cliente servidor com servidores do ecossistema Java mais usados como o Jboss e corporativamente o WebSphere da IBM.
+As arquiteturas da época se baseavam em cliente servidor com servidores do ecossistema [[Java]] mais usados como o Jboss e corporativamente o WebSphere da IBM.
 
 #### Noivado
 
@@ -234,13 +234,13 @@ Foi um aprendizado gigante na época aprendi muitas coisas de arquitetura que na
 
 Fizemos um excelente trabalho e entregamos esse projeto conforme as possibilidades, pois muitos duvidavam dessa entrega, era um sistema muito complexo desenvolvido em 4gl que era mantido por mais de 10 anos e ainda sendo alterado por muitas demandas que causavam duplicidade de código em duas aplicações que tinham que equiparar constantemente as regras de cálculo, um em Java e o outro em 4gl
 
-#### Gabrielly Barros dos Santos
+#### [[Gabrielly Barros dos Santos]]
 
-No fim do Ano de 2015 mal sabia e tinha implantado a sementinha da minha primeira filha, soube da notícia alguns dias depois, foi um mix de sentimentos e emoções ali já tinha certeza que a Gabrielly estava a caminho. 
+No fim do Ano de **2015** mal sabia e tinha implantado a sementinha da minha primeira filha, soube da notícia alguns dias depois, foi um mix de sentimentos e emoções ali já tinha certeza que a [[Gabrielly Barros dos Santos|Gabrielly]] estava a caminho. 
 
-Continuei trabalhando firme e agora com uma grande responsabilidade de ser pai, sempre a procura de aprender coisas novas em cada projeto que atuava,acompanhei novos frameworks surgindo, linguagens se destacando, o Java se adaptando com a versão 8 em seu auge. Conciliando com as matérias da pós Graduação
+Continuei trabalhando firme e agora com uma grande responsabilidade de ser pai, sempre a procura de aprender coisas novas em cada projeto que atuava,acompanhei novos frameworks surgindo, linguagens se destacando, o [[Java]] se adaptando com a versão 8 em seu auge. Conciliando com as matérias da pós Graduação
 
-Minha jóia tão esperada nasceu no dia 10/09/2016, Gabrielly Barros dos Santos, nunca tinha me sentido tão feliz e emocionado era uma sensação de extremo orgulho uma realização de que a minha continuidade que o meu DNA foi decodificado e compilado para um outro ser derivado de mim, e que poderia herdar minhas características, poderia re-implementar todos os meus comportamentos era de fato a minha filha uma instância de alguns joins da minha genética com a pessoa que até então era meu único amor. Que ao vê-la pela primeira vez já a amei como nada até então nessa vida.
+Minha jóia tão esperada nasceu no dia **10/09/2016**, [[Gabrielly Barros dos Santos]], nunca tinha me sentido tão feliz e emocionado era uma sensação de extremo orgulho uma realização de que a minha continuidade que o meu DNA foi decodificado e compilado para um outro ser derivado de mim, e que poderia herdar minhas características, poderia re-implementar todos os meus comportamentos era de fato a minha filha uma instância de alguns joins da minha genética com a pessoa que até então era meu único amor. Que ao vê-la pela primeira vez já a amei como nada até então nessa vida.
 
 Curti demais esse período, na época o 1° mês ficamos na casa da minha sogra aproveitando cada minuto da licença paternidade ao lado daquele pedacinho da gente, tive momentos incríveis me descobrindo como pai e entendendo a essência desse título e da responsabilidade que eu teria a partir dali. 
 
@@ -252,19 +252,19 @@ Tive a ideia de desenvolver um aplicativo que dado o tipo de choro traduzisse o 
 
 Ao retornar ao trabalho depois da realização do sonho de ter uma filha, me deparei com um projeto desafiador, um projeto que o principal objetivo era de centralizar as regras de aceitação de seguro do automóvel, pois o sistema possuía motores de Regras diversos desenvolvidos em C++, Informix 4gl, ILOG, Infra Rules de difícil manutenção e alta complexidade do qual se utilizava de uma gama de serviços integrados de Consulta para prover as variáveis de aceitação.
 
-#### Waterfall
+#### [[Waterfall]]
 
-Este projeto seguiria a metodologia cascata ainda gerenciado por um escritório de projeto, uma GP extremamente competente e confiante, conduzia o time de forma muito enérgica e perspicaz, contudo ao iniciar a fase de Pré-projeto tivemos fazes muito longas de levantamentos e análises para o total entendimento de escopo, e ao tentarmos ter a visão do todo acabamos não se atentando aos principais detalhes que só nos deparamos durante a execução.
+Este projeto seguiria a [[Waterfall|metodologia cascata]] ainda gerenciado por um escritório de projeto, uma GP extremamente competente e confiante, conduzia o time de forma muito enérgica e perspicaz, contudo ao iniciar a fase de Pré-projeto tivemos fazes muito longas de levantamentos e análises para o total entendimento de escopo, e ao tentarmos ter a visão do todo acabamos não se atentando aos principais detalhes que só nos deparamos durante a execução.
 
 Foi dado muito foco em mapear os serviços de consulta e prover um mecanismos que centralizasse essas consultas, mas a combinação de tecnologias escolhidas pelos especialistas na época traria desafios do qual não tínhamos noção dos impactos naquele projeto, desde esforço a real complexidade que traria para conseguirmos implantar esse novo sistema.
 
-#### Java 8 / CDI
+#### [[Java]] 8 / CDI
 
-Em paralelo, outro time trabalhava na construção de um novo cálculo de seguro desenvolvido com Java 8, CDI para gestão de dependências uma boa arquitetura para a época.
+Em paralelo, outro time trabalhava na construção de um novo cálculo de seguro desenvolvido com [[Java]] 8, CDI para gestão de dependências uma boa arquitetura para a época.
 
-#### Design Patterns
+#### [[Design Patterns]]
 
-Construímos em conjunto um componente que usava conceitos de BPMN desenvolvido utilizando orientação a objetos e alguns Design patterns que estudávamos na época como o Composite, Strategy, Builder, Decorator era um projeto para ser referência e fundação para a evolução do produto.
+Construímos em conjunto um componente que usava conceitos de BPMN desenvolvido utilizando [[Orientação a Objetos|orientação a objetos]] e alguns [[Design Patterns]] que estudávamos na época como o Composite, Strategy, Builder, Decorator era um projeto para ser referência e fundação para a evolução do produto.
 
 
 #### 3º Grande Desafio Profissional
@@ -293,17 +293,17 @@ Foram desenvolvidas algumas API’s para gerir o histórico dessas consultas, a 
 
 Foi o primeiro projeto que não obtive sucesso em toda a minha carreira, atrasado a mais de seis meses, time desacreditado, e rollout cancelado para os demais serviços de consulta que seriam centralizados, neste momento tudo estava desgastado meu psicológico, meu relacionamento, envelheci bons anos, perdi quase um ano do crescimento da minha filha, pois trabalhava finais de semana, e durante a semana entre a pós e os warroms o tempo passou que nem vi.
 
-#### Metodologias Ágeis
+#### [[Metodologias Ágeis]]
 
-O movimento de desenvolvimento ágil estava emergente, a real necessidade de dinamismo para evoluir os sistemas que suportam o negócio de seguros exigia uma efetiva agilidade que o modelo de fábrica de software e a metodologia cascata que era utilizada pelos gerente de projetos não entregava e escalava de forma a atender as demandas da época. Com isso vi alguns colegas serem demitidos ou saindo em massa pela primeira vez, passei a fazer parte de dos times de sistemas do qual desenvolvia as aplicações que esse time era responsável pela zeladoria e sustentação até então.
+O movimento de desenvolvimento ágil estava emergente, a real necessidade de dinamismo para evoluir os sistemas que suportam o negócio de seguros exigia uma efetiva agilidade que o modelo de fábrica de software e a [[Waterfall|metodologia cascata]] que era utilizada pelos gerente de projetos não entregava e escalava de forma a atender as demandas da época. Com isso vi alguns colegas serem demitidos ou saindo em massa pela primeira vez, passei a fazer parte de dos times de sistemas do qual desenvolvia as aplicações que esse time era responsável pela zeladoria e sustentação até então.
  
-Durante a pós tive meu primeiro contato com metodologias ágeis do qual, passei a vivenciar juntamente ao meu ambiente de trabalho, squads sendo formadas visão de produto sendo pensada e tribos sendo idealizadas com base em comunidades e especialidades, o scrum talvez não na sua forma plena mas todo o seu processo de aculturamento aconteceu ali e eu vivi isso, vi squads não performando , pois o produto sendo escalado seus sistemas estavam clamando para serem refatorados, pois era nítido que reestruturar os times e não refletir nos sistemas na sua base arquitetural, não era definitivamente uma decisão inteligente e prudente. Muitas squads alteravam o mesmo código e não tinha cultura de qualidade escalável que garantisse múltiplas mudanças da forma rápida que aconteceu, testes automatizados até então não eram feitos nesses sistemas, resumo o caos estava feito.
+Durante a pós tive meu primeiro contato com [[Metodologias Ágeis|metodologias ágeis]] do qual, passei a vivenciar juntamente ao meu ambiente de trabalho, squads sendo formadas visão de produto sendo pensada e tribos sendo idealizadas com base em comunidades e especialidades, o [[Scrum]] talvez não na sua forma plena mas todo o seu processo de aculturamento aconteceu ali e eu vivi isso, vi squads não performando , pois o produto sendo escalado seus sistemas estavam clamando para serem refatorados, pois era nítido que reestruturar os times e não refletir nos sistemas na sua base arquitetural, não era definitivamente uma decisão inteligente e prudente. Muitas squads alteravam o mesmo código e não tinha cultura de qualidade escalável que garantisse múltiplas mudanças da forma rápida que aconteceu, testes automatizados até então não eram feitos nesses sistemas, resumo o caos estava feito.
 
 
-#### (Impacta) Formatura
+#### [[Impacta]] - Formatura
 
-Nessa fase me formei na pós como especialista em Engenharia de Software pela Impacta de campos Elísios em São Paulo, foi um período importante do qual minha esposa me apoiou e segurou a barra, para que eu pudesse superar aquela fase da minha carreira e pudesse evoluir ainda mais profissionalmente e pessoalmente. 
-A pós graduação me deu uma visão mais completa de todo o contexto do qual eu estava passando e pude entender com clareza que aquele fracasso era consequência de uma metodologia de desenvolvimento de sistemas que já não se aplicava ao cenário da Porto Seguro, e que também a visão de arquitetura e Silos da TI trazia vieses e não era mais efetiva. Onde Infra e Times de ADM Dados não tinham nenhum contexto das necessidades dos times, e a lei de Conway tinha se aplicado e ocasionado o insucesso do projeto.
+Nessa fase me formei na pós como especialista em [[Engenharia de Software]] pela [[Impacta]] de campos Elísios em São Paulo, foi um período importante do qual minha esposa me apoiou e segurou a barra, para que eu pudesse superar aquela fase da minha carreira e pudesse evoluir ainda mais profissionalmente e pessoalmente. 
+A pós graduação me deu uma visão mais completa de todo o contexto do qual eu estava passando e pude entender com clareza que aquele fracasso era consequência de uma [[Waterfall|metodologia de desenvolvimento de sistemas]] que já não se aplicava ao cenário da [[Porto Seguro]], e que também a visão de arquitetura e Silos da TI trazia vieses e não era mais efetiva. Onde Infra e Times de ADM Dados não tinham nenhum contexto das necessidades dos times, e a lei de Conway tinha se aplicado e ocasionado o insucesso do projeto.
 
 #### Valorização da minha Família
 
@@ -317,24 +317,24 @@ No trabalho fomos apresentados a um novo coordenador, profissional excelente no 
 
 #### 4º Grande Desafio Profissional
 
-Em paralelo iniciou-se um programa para desenvolver um novo ecossistema para o seguro de Automóvel chamado Auto 2.0, nele as práticas de scrum com as melhores intenções das metodologias ágeis seriam aplicados. Uma consultoria foi contratada para ser “facilitadora” de todo esse processo, os melhores analistas, desenvolvedores e tech leads foram sendo recrutados para squads organizados por frentes que seriam futuramente produtos integrados para composição de um novo sistema que teria uso das “melhores” e novas tecnologias com um novo conceito de negócio.
+Em paralelo iniciou-se um programa para desenvolver um novo ecossistema para o seguro de Automóvel chamado [[Auto 2.0]], nele as práticas de [[Scrum]] com as melhores intenções das [[Metodologias Ágeis|metodologias ágeis]] seriam aplicados. Uma consultoria foi contratada para ser “facilitadora” de todo esse processo, os melhores analistas, desenvolvedores e tech leads foram sendo recrutados para squads organizados por frentes que seriam futuramente produtos integrados para composição de um novo sistema que teria uso das “melhores” e novas tecnologias com um novo conceito de negócio.
 
-Eu fui chamado para atuar junto a squad de aceitação, lá atuei como Desenvolvedor e Tech Lead junto com um time que tivemos a oportunidade de escolher a dedo, Scrum master era sensacional a nossa PO nem se fala o time rapidamente se entrosou se engajou e já sabia o que me esperava aquele projeto que eu fracassei tinha tudo na mão para refazê-lo de forma a me redimir comigo mesmo e mostrar que estava com razão para os outros que a outra solução idealizada pelo nosso Arquiteto seria a mais aderente para aquele tipo de necessidade
+Eu fui chamado para atuar junto a squad de aceitação, lá atuei como Desenvolvedor e Tech Lead junto com um time que tivemos a oportunidade de escolher a dedo, [[Scrum]] master era sensacional a nossa PO nem se fala o time rapidamente se entrosou se engajou e já sabia o que me esperava aquele projeto que eu fracassei tinha tudo na mão para refazê-lo de forma a me redimir comigo mesmo e mostrar que estava com razão para os outros que a outra solução idealizada pelo nosso Arquiteto seria a mais aderente para aquele tipo de necessidade
 
-Ali começamos a desenvolver uma api totalmente nova usando Spring Boot com Java 11 utilizando o MongoDB, super produtivo recriamos o centralizador de serviços de consultas tudo paralelo de forma reativa, implementamos todo o histórico das consultas em Collections dos quais eram totalmente dinâmicas conforme parametrizações os serviços de Consulta endpoint reuso de dados estruturas, performance, código limpo, Testes Unitário, Testes de Integração, Testes de Contrato, BDD, Sonar com os quality gates mais criteriosos cobertura de 80%, CI/CD, menos de 4 meses (7 Sprints) a api e as telas de gerenciamento dos serviços e consulta de histórico, refizemos usando o Angular 7, porque a versão inicial foi utilizado AngularJs que ficamos quase 2 anos desenvolvendo estava pronta e com mais do que 30 serviços de consulta funcionando e com certificação técnica entregue.
+Ali começamos a desenvolver uma api totalmente nova usando [[Spring Boot]] com [[Java]] 11 utilizando o [[MongoDB]], super produtivo recriamos o centralizador de serviços de consultas tudo paralelo de forma reativa, implementamos todo o histórico das consultas em Collections dos quais eram totalmente dinâmicas conforme parametrizações os serviços de Consulta endpoint reuso de dados estruturas, performance, código limpo, Testes Unitário, Testes de Integração, Testes de Contrato, [[BDD]], Sonar com os quality gates mais criteriosos cobertura de 80%, [[CI/CD]], menos de 4 meses (7 Sprints) a api e as telas de gerenciamento dos serviços e consulta de histórico, refizemos usando o [[Angular]] 7, porque a versão inicial foi utilizado AngularJs que ficamos quase 2 anos desenvolvendo estava pronta e com mais do que 30 serviços de consulta funcionando e com certificação técnica entregue.
 Me redimir comigo mesmo e ter adquirido conhecimentos de novas tecnologias e conceitos que me fizeram evoluir de um Analista Desenvolvedor pleno até então, para um Desenvolvedor Sênior e uma experiência como Tech Lead, 
 
 #### 5º Grande Desafio Profissional
 
-Por ter me destacado e ter feito novamente um bom trabalho, surgiu a oportunidade de atuar em uma tribo que tinha como propósito evoluir as questões de DevOps que futuramente seria DevSecOps em toda a empresa. Foi um período de muito aprendizado implantamos um Modelo de Trabalho, viabilizando ferramentas como o Jenkins com primeiros códigos de IAC com Ansible rodando em pipelines de CI/CD integrados, templates e archetypes para servir como base e acelerar outros times que poderiam ser beneficiados, aprendi técnicas de Desenvolvimento Seguro, foi um período muito rico onde pude colaborar com pessoas super competentes e ricas de conhecimento e espírito de progresso evolução e aculturamento de boas práticas de desenvolvimento de software pude ver a essência da efetiva agilidade. 
+Por ter me destacado e ter feito novamente um bom trabalho, surgiu a oportunidade de atuar em uma tribo que tinha como propósito evoluir as questões de [[DevOps]] que futuramente seria DevSecOps em toda a empresa. Foi um período de muito aprendizado implantamos um Modelo de Trabalho, viabilizando ferramentas como o [[Jenkins]] com primeiros códigos de IAC com [[Ansible]] rodando em pipelines de [[CI/CD]] integrados, templates e archetypes para servir como base e acelerar outros times que poderiam ser beneficiados, aprendi técnicas de Desenvolvimento Seguro, foi um período muito rico onde pude colaborar com pessoas super competentes e ricas de conhecimento e espírito de progresso evolução e aculturamento de boas práticas de desenvolvimento de software pude ver a essência da efetiva agilidade. 
 
-#### Nicolly Barros dos Santos
+#### [[Nicolly Barros dos Santos]]
 
-Chegou a hora de conhecer minha segunda filha 16/02/2019, Nicolly Barros dos Santos, já havia antecipado as minhas férias, para acompanhar o fim da gravidez da minha esposa. Numa noite comendo comida japonesa e brincando com a Gaby, ela decidiu vir. Foi intenso e amedrontador a Kelly sentia muitas dores com a bolsa estourada no carro e a gente nem sabia até então, tentei manter a calma acalmar ela e a Gaby, chegamos enfim no hospital Santa Joana - SP o mesmo que a Gaby nasceu. Fomos diretamente ao estacionamento, a Kelly foi levada de cadeira de rodas gritando de dor, eu com a Gaby no colo aquele monte de malas que já andavam com a gente no carro, pois poderia vir a qualquer hora. Fiz a entrada dela logo fui informado que ela estava com a bolsa estourada e que o parto seria naquele momento, liguei para minha mãe e minha sogra avisando sobre a chegada da Nicolly, que vieram a chegar já durante o processo do parto. Neste dia a Gaby conheceu a sua parceira da vida toda que registramos em uma foto que nunca mais vou esquecer daquela cena. 
+Chegou a hora de conhecer minha segunda filha **16/02/2019**, [[Nicolly Barros dos Santos]], já havia antecipado as minhas férias, para acompanhar o fim da gravidez da minha esposa. Numa noite comendo comida japonesa e brincando com a [[Gabrielly Barros dos Santos|Gaby]], ela decidiu vir. Foi intenso e amedrontador a [[Kelly Barros Pereira|Kelly]] sentia muitas dores com a bolsa estourada no carro e a gente nem sabia até então, tentei manter a calma acalmar ela e a [[Gabrielly Barros dos Santos|Gaby]], chegamos enfim no hospital Santa Joana - SP o mesmo que a [[Gabrielly Barros dos Santos|Gaby]] nasceu. Fomos diretamente ao estacionamento, a [[Kelly Barros Pereira|Kelly]] foi levada de cadeira de rodas gritando de dor, eu com a [[Gabrielly Barros dos Santos|Gaby]] no colo aquele monte de malas que já andavam com a gente no carro, pois poderia vir a qualquer hora. Fiz a entrada dela logo fui informado que ela estava com a bolsa estourada e que o parto seria naquele momento, liguei para minha mãe e minha sogra avisando sobre a chegada da [[Nicolly Barros dos Santos|Nicolly]], que vieram a chegar já durante o processo do parto. Neste dia a [[Gabrielly Barros dos Santos|Gaby]] conheceu a sua parceira da vida toda que registramos em uma foto que nunca mais vou esquecer daquela cena. 
 
-#### Python
+#### [[Python]]
 
-Fiquei um bom tempo em casa por ter juntado licença paternidade mais férias e mais um período que tinha de banco de horas da época, pude ficar praticamente os 2 primeiros meses junto da minha nova pequena e dando muito atenção para a Gaby principalmente, pude estudar bastante na época conheci mais sobre Python e frameworks do seu ecossistema como o Flask,DJango, Pandas e o Jupyter do qual fiquei vislumbrado pelas inúmeras libs disponíveis e comunidade do Python e aplicabilidade a Machine Learning e Ciência de Dados.
+Fiquei um bom tempo em casa por ter juntado licença paternidade mais férias e mais um período que tinha de banco de horas da época, pude ficar praticamente os 2 primeiros meses junto da minha nova pequena e dando muito atenção para a [[Gabrielly Barros dos Santos|Gaby]] principalmente, pude estudar bastante na época conheci mais sobre [[Python]] e frameworks do seu ecossistema como o Flask,DJango, Pandas e o Jupyter do qual fiquei vislumbrado pelas inúmeras libs disponíveis e comunidade do [[Python]] e aplicabilidade a Machine Learning e Ciência de Dados.
 
 #### 2ª ideia de APP (mapa de conhecimentos)
 
@@ -342,19 +342,19 @@ Nessa Época 2019 fiz o meu primeiro curso sobre Machine Learning na epoca pela 
 
 Pensei em um projeto que pudesse mapear o que precisamos aprender para uma profissão ou para fazer uma tarefa especifica seja da mais simples a mais complexa.
 
-#### Pandemia do Corona Virus(COVID 19)
+#### Pandemia do Corona Virus (COVID-19)
 
-Nessa época começou todo o processo de isolamento para as pessoas não serem infectadas, porem com o aumento de mortes foram aumentando as restrições e a Porto Seguro na época tambem fez as movimentações com os seus funcionarios e eu passei a trabalhar em Home Office desde então
+Nessa época (**2020**) começou todo o processo de isolamento para as pessoas não serem infectadas, porem com o aumento de mortes foram aumentando as restrições e a [[Porto Seguro]] na época tambem fez as movimentações com os seus funcionarios e eu passei a trabalhar em Home Office desde então
 
 Foi um processo adaptativo tanto para mim quanto para minha esposa e filhas, pois a partir daquele momento o meu local de trabalho se tornou minha casa e eu passei a ter um lugar fixo com o meu ambiente de trabalho, reuniões atraz de reuniões marcavam o meu dia e como programador e lider de sistemas tinha que dar conta de atender as demandas evoluir os sistemas entre outras coisas do meu dia a dia de trabalho como Analista de Sistemas, Programador. Ao sair do trabalho estava ali com a minha esposa filhas integrados a minha rotina.
 
-Consegui aproveitar muito bem essa fase tive a oportunidade de ver a minha filha Nicolly crescendo e se desenvolvendo diferente do que aconteceu com a Gaby que fui mais ausente devido projetos desafiadores que tive.
+Consegui aproveitar muito bem essa fase tive a oportunidade de ver a minha filha [[Nicolly Barros dos Santos|Nicolly]] crescendo e se desenvolvendo diferente do que aconteceu com a [[Gabrielly Barros dos Santos|Gaby]] que fui mais ausente devido projetos desafiadores que tive.
 
 #### Qualidade Auto
 
-Por ser uma referencia tecnica e de processos dentro da Porto Seguro relacionados a DevSecOps e cultura de agilidade e qualidade fui convidado em atuar em uma Squad do time de Qualidade que tinha como foco evoluir a maturidade dos sistemas em Testes automatizados.
+Por ser uma referencia tecnica e de processos dentro da [[Porto Seguro]] relacionados a [[DevOps|DevSecOps]] e cultura de agilidade e qualidade fui convidado em atuar em uma Squad do time de Qualidade que tinha como foco evoluir a maturidade dos sistemas em Testes automatizados.
 
-Trabalhei com o Alberto um QA na epoca muito ponta firme com genuino interesse em aprender e evoluir, conseguimos construir um portal da qualidade juntos e automatizar varios fluxos de negócio otimizando e cobrindo de forma funcional varias features que demandavam esforços de varios testers e foi bem bacana a experiencia e conhecimento adiquirido em tecnologias como selenium, Tymeleaf e BDD.
+Trabalhei com o [[Alberto]] um QA na epoca muito ponta firme com genuino interesse em aprender e evoluir, conseguimos construir um [[Portal da Qualidade]] juntos e automatizar varios fluxos de negócio otimizando e cobrindo de forma funcional varias features que demandavam esforços de varios testers e foi bem bacana a experiencia e conhecimento adiquirido em tecnologias como selenium, Tymeleaf e [[BDD]].
 
 #### System Team e Qualidade Auto 2.0
 
@@ -378,31 +378,31 @@ Profª Maria me passou a minha primeira série de treino, já habia mais de 10 a
 
 Compartilhei que trabalho sentado e que precisava fazer um fortalecimento principalmente dos musculos do pescoço como o trapézio e musculos das costas e peitoral para manter uma postura mais ereta
 
-#### Saida da Porto Seguro
+#### Saida da [[Porto Seguro]]
 
-Foi um processo bem intenso. Na época já havia sido procurado pelo meu atual gerente que já havia conversado comigo compartilhando que o Cordenador de Sistemas do Auto 2.0 estava incomodado e irredutivel em ser contrariado pelo trabalho que estavamos fazendo em relação a qualidade que apontar falhas em decisões dele não era o que ele esperava do nosso trabalho e que deveriamos ajustar as automações para funcionar mesmo que os sistemas apresentassem erros, meio que enxugando gelo, não tinha condições daquilo dar certo uma vez que as dividas tecnicas, bugs e instabilidade do sistema era constante e ele repassava que estava tudo bem sendo que todos que ali trabalhando sabiam que estava com diversos problemas que já haviamos pontuado através dos testes e metricas de qualidade que implantamos e ele não atuava para endereça-los e sanar de forma efetiva sem mascarar os principais problemas tecnicos e de arquitetura que tinha na epoca, pois ele estava mais interessado em manter a reputação da consultoria que ele tinha contratado ao invés de entregar a modernização dos sistemas Automóvel com o Auto 2.0.
+Foi um processo bem intenso. Na época já havia sido procurado pelo meu atual gerente que já havia conversado comigo compartilhando que o Cordenador de Sistemas do [[Auto 2.0]] estava incomodado e irredutivel em ser contrariado pelo trabalho que estavamos fazendo em relação a qualidade que apontar falhas em decisões dele não era o que ele esperava do nosso trabalho e que deveriamos ajustar as automações para funcionar mesmo que os sistemas apresentassem erros, meio que enxugando gelo, não tinha condições daquilo dar certo uma vez que as dividas tecnicas, bugs e instabilidade do sistema era constante e ele repassava que estava tudo bem sendo que todos que ali trabalhando sabiam que estava com diversos problemas que já haviamos pontuado através dos testes e metricas de qualidade que implantamos e ele não atuava para endereça-los e sanar de forma efetiva sem mascarar os principais problemas tecnicos e de arquitetura que tinha na epoca, pois ele estava mais interessado em manter a reputação da consultoria que ele tinha contratado ao invés de entregar a modernização dos sistemas Automóvel com o [[Auto 2.0]].
 
-Iniciei aplicando para vagas em outras empresas como a BV, Mercado Livre e Hotmart
+Iniciei aplicando para vagas em outras empresas como a [[BV]], [[Mercado Livre]] e [[Hotmart]]
 
 Após passar nas 3 tive essa decisão a tomar.
 
-Na BV teria em torno de 30% a mais de salario do que as outras 2, porem trabalhando na area de qualidade como Tech Lead em QA implantando cultura de qualidade automações e evoluindo a maturidade dos sistemas
+Na [[BV]] teria em torno de 30% a mais de salario do que as outras 2, porem trabalhando na area de qualidade como Tech Lead em QA implantando cultura de qualidade automações e evoluindo a maturidade dos sistemas
 
-No Mercado Livre era para trabalhar com java dando manutenção em alguns sistemas Legado usando EJB e Struts, que precisariam ser migrados. Fiquei com receio de ficar defasado e passar por um processo que já estava passando na Porto de migração de sistemas Legados.
+No [[Mercado Livre]] era para trabalhar com [[Java]] dando manutenção em alguns sistemas Legado usando EJB e Struts, que precisariam ser migrados. Fiquei com receio de ficar defasado e passar por um processo que já estava passando na [[Porto Seguro]] de migração de sistemas Legados.
 
-Hotmart empresa de um ramo de negócio disruptiva de Marketing Digital, Unicornio brasileira com stack de tecnologia totalmente inovadora. E com uma cultura invejável com pilares e mantras muito empolgantes e motivadores, porem com uma remuneração menor do que as duas, mas com uma flexibilidade maior em relação a horarios e tendencia a me proporcionar menos estress
+[[Hotmart]] empresa de um ramo de negócio disruptiva de [[Marketing Digital]], Unicornio brasileira com stack de tecnologia totalmente inovadora. E com uma cultura invejável com pilares e mantras muito empolgantes e motivadores, porem com uma remuneração menor do que as duas, mas com uma flexibilidade maior em relação a horarios e tendencia a me proporcionar menos estress
 
-Ainda na Porto Seguro, falei com o meu antigo coordenador que sem dúvidas foi um dos melhores o Renato Pftzenmeir compartilhei que já estava decidido em sair e tambem comuniquei o coordenador que estava substituindo ele pois ele tinha ido para o Porto Bank. Fiz aquele email emplematico agradescendo a todos com que trabalhei.
+Ainda na [[Porto Seguro]], falei com o meu antigo coordenador que sem dúvidas foi um dos melhores o [[Renato Pftzenmeir]] compartilhei que já estava decidido em sair e tambem comuniquei o coordenador que estava substituindo ele pois ele tinha ido para o Porto Bank. Fiz aquele email emplematico agradescendo a todos com que trabalhei.
 
 No outro dia fui lá de cabeça erguida e muita gratidão por tudo o que aprendi e construi naquela empresa, fiz a minha carta de demissão. Neste dia lembro que até chorei ao sair do carro com o crachá na mão para entregar ao RH, e foi isso cheguei lá fiz o processo de demissão entreguei a minha maquina e me despedi das pessoas que estavam lá pessoalmente, a maioria estava em Home então não tive muito contato.
 
-### Hotmart
+### [[Hotmart]]
 
-A Hotmart eu conheci através de um PodCast que a Alura fez e que o Matador(Marco Aurélio) falava com muito Love e conhecimento do dia a dia na Hotmart, lembro dele comentar das tecnologias e magia de trabalhar com autonomia e Liberdade que isso era os mantras deles e eles tinham isso em sua cultura, e que usavam a stack da AWS e já estavam bem avançados em Cloud falando dos serviços e desafios de uma forma muito cativante de falar que me encantou.
+A [[Hotmart]] eu conheci através de um PodCast que a Alura fez e que o [[Marco Aurélio|Matador]] (Marco Aurélio) falava com muito Love e conhecimento do dia a dia na [[Hotmart]], lembro dele comentar das tecnologias e magia de trabalhar com autonomia e Liberdade que isso era os mantras deles e eles tinham isso em sua cultura, e que usavam a stack da [[AWS]] e já estavam bem avançados em Cloud falando dos serviços e desafios de uma forma muito cativante de falar que me encantou.
 
-Quando comecei a trabalhar na Hotmart, participei de um processo de desafio de Onboard com outros Troppers.
+Quando comecei a trabalhar na [[Hotmart]], participei de um processo de desafio de Onboard com outros Troppers.
 
-Precisavamos criar e cadastrar um infoproduto na plataforma da Hotmart e compartilhar a experiencia e ferramentas que utilizamos.
+Precisavamos criar e cadastrar um infoproduto na plataforma da [[Hotmart]] e compartilhar a experiencia e ferramentas que utilizamos.
 
 Foi muito legal e aprendi muito com esse processo em paralelo estava a conhecer meu novo time e sistemas que iria passar a trabalhar.
 

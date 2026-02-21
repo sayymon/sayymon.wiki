@@ -4,7 +4,6 @@ Bem-vindo Eu do futuro ou alguém que me conhece ou me conheceu ... esta é minh
 * [Formação Acadêmica](https://github.com/sayymon/sayymon/wiki/Formação-Acadêmica)
 * [Conhecimentos](https://github.com/sayymon/sayymon/wiki/Conhecimentos)
 * [Experiência profissional](https://github.com/sayymon/sayymon/wiki/Experiencia_Profissional)
-* [Livros](https://github.com/sayymon/sayymon/wiki/Livros)
 
 Em busca de autoconhecimento, mergulhei nas páginas desta wiki para compartilhar e relembrar minha trajetória ao longo da vida pessoal, profissional e acadêmica. 
 
