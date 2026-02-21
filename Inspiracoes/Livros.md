@@ -33,20 +33,6 @@ Ficção que me fez refletir sobre criptografia, segurança e o poder da tecnolo
 
 ---
 
-## Sobre Arquitetura e Sistemas
-
-### Building Microservices - Sam Newman
-Fundamental para entender arquitetura de microsserviços na prática, não apenas na teoria.
-
----
-
-## Sobre Metodologias e Processos
-
-### The Phoenix Project - Gene Kim
-Me fez entender DevOps como cultura, não apenas ferramentas. Mudou minha visão sobre fluxo de trabalho.
-
----
-
 ## Sobre Mindset e Desenvolvimento Pessoal
 
 ### Tecnologia não é tudo

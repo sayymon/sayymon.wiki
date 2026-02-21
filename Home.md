@@ -4,33 +4,33 @@ Sou Saymon, e esta wiki é um reflexo da minha existência - uma forma de compar
 
 ## Navegação
 
-### 🧭 [Sobre Mim](Sobre-Mim.md)
+### 🧭 [Sobre Mim](Sobre-Mim)
 Princípios, valores e visão de mundo que me definem.
 
 ### 📖 Jornada
-- [Marcos Pessoais](Jornada/Marcos-Pessoais.md) - Momentos transformadores da vida
-- [Marcos Profissionais](Jornada/Marcos-Profissionais.md) - Evolução na carreira
-- [Formação Acadêmica](Jornada/Formacao-Academica.md) - Trajetória educacional
+- [Marcos Pessoais](Jornada/Marcos-Pessoais) - Momentos transformadores da vida
+- [Marcos Profissionais](Jornada/Marcos-Profissionais) - Evolução na carreira
+- [Formação Acadêmica](Jornada/Formacao-Academica) - Trajetória educacional
 
 ### ✨ Inspirações
-- [Pessoas que Admiro](Inspiracoes/Pessoas-que-Admiro.md)
-- [Frases](Inspiracoes/Frases.md)
-- [Livros](Inspiracoes/Livros.md)
-- [Filmes e Séries](Inspiracoes/Filmes-Series.md)
+- [Pessoas que Admiro](Inspiracoes/Pessoas-que-Admiro)
+- [Frases](Inspiracoes/Frases)
+- [Livros](Inspiracoes/Livros)
+- [Filmes e Séries](Inspiracoes/Filmes-Series)
 
 ### 🌍 Experiências
-- [Lugares](Experiencias/Lugares.md) - Viagens e memórias
-- [Atividades](Experiencias/Atividades.md) - Coisas que já fiz
-- [Bucket List](Experiencias/Bucket-List.md) - Coisas que quero fazer
+- [Lugares](Experiencias/Lugares) - Viagens e memórias
+- [Atividades](Experiencias/Atividades) - Coisas que já fiz
+- [Bucket List](Experiencias/Bucket-List) - Coisas que quero fazer
 
 ### 💻 Projetos
-- [Projetos Formativos](Projetos/Projetos-Formativos.md) - Escola, faculdade e primeiros passos
-- [Projetos Profissionais](Projetos/Projetos-Profissionais.md) - Experiências corporativas
-- [Projetos Pessoais](Projetos/Projetos-Pessoais.md) - Empreendimentos e iniciativas próprias
+- [Projetos Formativos](Projetos/Projetos-Formativos) - Escola, faculdade e primeiros passos
+- [Projetos Profissionais](Projetos/Projetos-Profissionais) - Experiências corporativas
+- [Projetos Pessoais](Projetos/Projetos-Pessoais) - Empreendimentos e iniciativas próprias
 
 ### 🔮 Futuro
-- [Visão de Mundo](Futuro/Visao-de-Mundo.md) - Perspectivas política, espiritual e tecnológica
-- [Objetivos e Anseios](Futuro/Objetivos-Anseios.md) - Metas e sonhos
+- [Visão de Mundo](Futuro/Visao-de-Mundo) - Perspectivas política, espiritual e tecnológica
+- [Objetivos e Anseios](Futuro/Objetivos-Anseios) - Metas e sonhos
 
 ---
 

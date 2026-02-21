@@ -26,7 +26,6 @@ Metas pessoais e profissionais que guiam minha jornada.
 ### Carreira
 - Consolidar posição como Staff Engineer
 - Expandir influência técnica
-- Mentorar desenvolvedores
 - Contribuir para a comunidade de tecnologia
 
 ### Empreendedorismo
@@ -39,20 +38,17 @@ Metas pessoais e profissionais que guiam minha jornada.
 - Dominar tecnologias de IA
 - Manter-me atualizado com tendências
 - Desenvolver novas habilidades humanas
-- Aprender continuamente
+- Aprender continuamente sobre engenharia de software
 
 ## Anseios de Impacto
 
 ### Legado Profissional
-- Deixar código melhor do que encontrei
-- Formar desenvolvedores melhores
 - Contribuir para projetos que impactem vidas
 - Ser referência em engenharia de software
 
 ### Legado Pessoal
 - Ser lembrado como bom pai
 - Ser exemplo de integridade
-- Inspirar outros através da minha jornada
 - Deixar o mundo melhor do que encontrei
 
 ## Visão de Futuro

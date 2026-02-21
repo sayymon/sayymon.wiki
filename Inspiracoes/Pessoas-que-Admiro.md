@@ -21,7 +21,7 @@ Inovador em eletricidade e energia. Visionário que pensava décadas à frente d
 ## Pioneiros da Computação e IA
 
 ### Alan Turing
-Pai da computação e IA teórica. Sem ele, minha profissão talvez não existisse. Um gênio que pagou um preço alto por ser quem era.
+Pai da computação e IA teórica. Sem ele, minha profissão talvez não existisse. Um gênio atemporal para quem curte tecnologia.
 
 ### John McCarthy
 Inventor do Lisp e do termo "Inteligência Artificial". Pioneiro que definiu um campo inteiro de estudo.
@@ -58,7 +58,7 @@ Marketing e mindset empreendedor. Me faz pensar sobre posicionamento, marca pess
 Inovação em tech e espaço. Visionário que não aceita limites e transforma indústrias inteiras.
 
 ### João Pedro Rezende (Hotmart)
-Criador da plataforma de infoprodutos onde trabalho. Construiu algo que democratizou o empreendedorismo digital no Brasil.
+Criador da plataforma de infoprodutos onde trabalho. Construiu algo incrivel e um Deck de Cultura inspirador que democratizou o empreendedorismo digital no Brasil.
 
 ## Comunicadores e Educadores
 
@@ -69,16 +69,16 @@ Explica ciência e tecnologia de forma acessível e divertida. Me inspira a comu
 Neurocientista brasileiro de renome mundial. Trabalho em interface cérebro-máquina. Me inspira pela excelência científica e por mostrar que brasileiros podem estar na vanguarda da ciência mundial.
 
 ### Rodrigo Silva
-Comunicador que traz reflexões profundas sobre diversos temas. Me inspira pela forma de pensar e comunicar ideias complexas.
+Teologo que traz reflexões profundas sobre religião e espiritualidade. Me inspira pela forma de pensar e comunicar ideias sobre a biblia.
 
-### Daniel Lopes
-Profissional que admiro pela trajetória e contribuições na área de tecnologia.
+### Daniel Lopez
+Doutor em Linguistica e tem varias contribuições na área de filosofia e impacto da tecnologia na sociedade, alem de varias teorias da conspiração legais.
 
 ---
 
 ## O Padrão
 
-O que vejo em comum nessas pessoas: tinham uma visão bem clara dos seus princípios e valores, e buscavam fazer algo com propósito. Quando elas têm isso bem idealizado, tudo se torna mais natural e motivador.
+O que vejo em comum nessas pessoas: uma visão bem clara dos seus princípios e valores, buscam fazer algo com propósito. Quando elas têm isso bem idealizado, tudo se torna mais natural e motivador.
 
 São pessoas que não apenas falaram, mas fizeram. Que não apenas sonharam, mas construíram. Que deixaram o mundo diferente do que encontraram.
 

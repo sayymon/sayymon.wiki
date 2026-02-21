@@ -4,7 +4,7 @@ Empreendimentos e iniciativas que estou construindo para o futuro.
 
 ---
 
-## IA4S - Inteligência Artificial para as 4 Áreas da Vida
+## IA4S - Inteligência Artificial para as 4 Áreas da Vida (2026)
 
 **Conceito**: Empresa que integra IA nas 4 principais áreas da vida humana:
 - Vida Pessoal
@@ -34,7 +34,7 @@ Empreendimentos e iniciativas que estou construindo para o futuro.
 
 ---
 
-## Perito Técnico Judicial
+## Perito Técnico Judicial (2026)
 
 **Motivação**: Acredito profundamente que o poder judiciário vai precisar cada vez mais de profissionais com know-how técnico para atender as demandas de processos.
 
@@ -59,7 +59,7 @@ Empreendimentos e iniciativas que estou construindo para o futuro.
 
 ---
 
-## Canal Engenharia Reversa
+## Canal Engenharia Reversa (2026-2027)
 
 **Propósito Duplo**:
 1. Melhorar minha comunicação e carisma
@@ -96,10 +96,6 @@ Esses projetos representam minha transição de executor para criador. Não quer
 Cada projeto tem um propósito claro:
 - **IA4S**: Aplicar IA para resolver problemas reais
 - **Perito Técnico**: Usar conhecimento técnico para contribuir com a justiça
-- **Canal**: Compartilhar conhecimento e inspirar outros desenvolvedores
+- **Canal**: Compartilhar conhecimento e inspirar outros engenheiros de software
 
 São projetos que unem realização pessoal e impacto no mundo - exatamente o que busco.
-
----
-
-**Nota**: Aguardando seus detalhes sobre cada projeto para expandir esta seção!

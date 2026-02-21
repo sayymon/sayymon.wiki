@@ -6,8 +6,8 @@ Esta é minha jornada de autodescoberta e crescimento contínuo - um espaço ond
 
 Explore minha trajetória através das seguintes seções:
 
-- **[Home](Home.md)** - Ponto de partida da jornada
-- **[Sobre Mim](Sobre-Mim.md)** - Princípios, valores e visão de mundo
+- **[Home](Home)** - Ponto de partida da jornada
+- **[Sobre Mim](Sobre-Mim)** - Princípios, valores e visão de mundo
 - **[Jornada](Jornada/)** - Marcos pessoais, profissionais e formação acadêmica
 - **[Inspirações](Inspiracoes/)** - Pessoas, frases, livros e conteúdos que me marcaram
 - **[Experiências](Experiencias/)** - Lugares visitados, atividades e bucket list
@@ -18,11 +18,6 @@ Explore minha trajetória através das seguintes seções:
 
 Cada experiência compartilhada aqui não apenas serve como um espelho que reflete minha existência, mas também como uma chama de inspiração que alimenta minha automotivação em continuar evoluindo e contribuindo para o mundo.
 
-## 🚀 Sobre Mim
-
-Sou Saymon, desenvolvedor, arquiteto de software e eterno aprendiz. Apaixonado por tecnologia, IA e por deixar cada lugar melhor do que encontrei.
-
-Atualmente trabalho como Staff Engineer, onde aplico conhecimento acumulado para resolver problemas complexos, mentorar pessoas e contribuir para a evolução da tecnologia.
 
 ## 💼 Projetos Pessoais
 
@@ -78,4 +73,4 @@ Atualmente trabalho como Staff Engineer, onde aplico conhecimento acumulado para
 
 ![Profile views counter](https://komarev.com/ghpvc/?username=sayymon&&style=flat-square)  
 
-*"Deixe o lugar melhor do que você encontrou."*
+*"Deixe cada lugar melhor do que você encontrou."*

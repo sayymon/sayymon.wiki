@@ -17,15 +17,15 @@ Fui o head do projeto - projetei toda a arquitetura, fiz o mapeamento de requisi
 
 Mesmo que no final não conseguimos atender todos os objetivos, o que foi feito e o mato alto que cortamos viabilizou o Auto 2.0. Foi um fracasso por não entregar todas as features no prazo considerando os desafios técnicos, mas um sucesso em aprendizado e fundação.
 
-### Projeto Auto 2.0 (Tech Lead de Qualidade)
-Atuei em um papel delicado como Tech Lead do time de Qualidade. Conflitos corporativos e desgaste emocional me trouxeram reflexos de desconfiança, mas também me tornaram mais resiliente a certos tipos de situações que até então não tinha passado como Analista e Líder de Sistemas.
-
-Aprendi a lidar com consultorias como Accenture, políticas corporativas complexas e a importância de manter o foco técnico mesmo em ambientes desafiadores.
-
 ### Fluxo DevSecOps na Porto Seguro
 Fui um dos pioneiros no desenho do modelo de CI/CD - começamos a pilotar o Jenkins e futuramente o GitLab. Precisava de um framework junto ao time de Governança para definir o novo método de desenvolvimento de software da Porto Seguro.
 
 Foi onde aprendi sobre automação, segurança integrada e cultura DevOps na prática.
+
+### Projeto Auto 2.0 (Tech Lead de Qualidade)
+Atuei em um papel delicado como Tech Lead do time de Qualidade. Conflitos corporativos e desgaste emocional me trouxeram reflexos de desconfiança, mas também me tornaram mais resiliente a certos tipos de situações que até então não tinha passado como Analista e Líder de Sistemas.
+
+Aprendi a lidar com consultorias como Accenture, políticas corporativas complexas e a importância de manter o foco técnico mesmo em ambientes desafiadores.
 
 ## Evolução na Hotmart
 
@@ -41,6 +41,20 @@ Fui para outro time focado em Comunicações: Email, SMS, WhatsApp e Notificaç�
 Tive minha primeira experiência como Staff Engineer, podendo analisar e mapear possíveis problemas em times que precisavam de apoio na visão sistêmica e de possíveis gargalos técnicos.
 
 Fiz assessments para times de Financial Services e Sales Support - um trabalho completo que trouxe vários pontos de melhoria, desde mudança do SAP Business One para o SAP S/4HANA até foco em automação para o time ganhar fôlego para desenvolver novas features e não ficar só atendendo tickets.
+
+### Projeto Lead Generation (Atual)
+Como Staff Engineer, estou apoiando dois desenvolvedores (pleno e sênior) em um time de Growth focado em automação de geração de leads.
+
+Estou reaprendendo o poder de fortalecer fundações e ferramentas. Uma boa arquitetura alinhada a princípios de DDD ajuda muito, inclusive times dinâmicos como Growth que demandam entregas constantes, a criarem software com qualidade e até documentação funcional.
+
+Implementamos fluxos completos de Inbound Form e Signup, integrando com Salesforce e agentes de IA para qualificação automatizada de leads. Transformamos o processo de geração de leads de manual para automatizado, permitindo que os times comerciais foquem em leads qualificados.
+
+**Aprendizados atuais**:
+- Fundações sólidas aceleram entregas futuras
+- DDD traz clareza mesmo em times dinâmicos
+- Qualidade não é inimiga de velocidade
+- Código bem modelado é autodocumentado
+- Mentoria me faz crescer também
 
 ## Certificações
 
