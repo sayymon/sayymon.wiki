@@ -19,9 +19,8 @@ Princípios, valores e visão de mundo que me definem.
 - [Filmes e Séries](Inspiracoes/Filmes-Series)
 
 ### 🌍 Experiências
-- [Lugares](Experiencias/Lugares) - Viagens e memórias
-- [Atividades](Experiencias/Atividades) - Coisas que já fiz
-- [Bucket List](Experiencias/Bucket-List) - Coisas que quero fazer
+- [Lugares](Experiencias/Lugares) - Viagens e memórias que pretendo construir
+- [Atividades](Experiencias/Atividades) - Coisas que já fiz e quero fazer
 
 ### 💻 Projetos
 - [Projetos Formativos](Projetos/Projetos-Formativos) - Escola, faculdade e primeiros passos

@@ -10,7 +10,7 @@ Explore minha trajetória através das seguintes seções:
 - **[Sobre Mim](Sobre-Mim)** - Princípios, valores e visão de mundo
 - **[Jornada](Jornada/)** - Marcos pessoais, profissionais e formação acadêmica
 - **[Inspirações](Inspiracoes/)** - Pessoas, frases, livros e conteúdos que me marcaram
-- **[Experiências](Experiencias/)** - Lugares visitados, atividades e bucket list
+- **[Experiências](Experiencias/)** - Lugares visitados e atividades
 - **[Projetos](Projetos/)** - Projetos formativos, profissionais e pessoais
 - **[Futuro](Futuro/)** - Visão de mundo, objetivos e anseios
 
