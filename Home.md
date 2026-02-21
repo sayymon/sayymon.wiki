@@ -8,28 +8,28 @@ Sou Saymon, e esta wiki é um reflexo da minha existência - uma forma de compar
 Princípios, valores e visão de mundo que me definem.
 
 ### 📖 Jornada
-- [Marcos Pessoais](Jornada/Marcos-Pessoais) - Momentos transformadores da vida
-- [Marcos Profissionais](Jornada/Marcos-Profissionais) - Evolução na carreira
-- [Formação Acadêmica](Jornada/Formacao-Academica) - Trajetória educacional
+- [Marcos Pessoais](Marcos-Pessoais) - Momentos transformadores da vida
+- [Marcos Profissionais](Marcos-Profissionais) - Evolução na carreira
+- [Formação Acadêmica](Formacao-Academica) - Trajetória educacional
 
 ### ✨ Inspirações
-- [Pessoas que Admiro](Inspiracoes/Pessoas-que-Admiro)
-- [Frases](Inspiracoes/Frases)
-- [Livros](Inspiracoes/Livros)
-- [Filmes e Séries](Inspiracoes/Filmes-Series)
+- [Pessoas que Admiro](Pessoas-que-Admiro)
+- [Frases](Frases)
+- [Livros](Livros)
+- [Filmes e Séries](Filmes-Series)
 
 ### 🌍 Experiências
-- [Lugares](Experiencias/Lugares) - Viagens e memórias que pretendo construir
-- [Atividades](Experiencias/Atividades) - Coisas que já fiz e quero fazer
+- [Lugares](Lugares) - Viagens e memórias que pretendo construir
+- [Atividades](Atividades) - Coisas que já fiz e quero fazer
 
 ### 💻 Projetos
-- [Projetos Formativos](Projetos/Projetos-Formativos) - Escola, faculdade e primeiros passos
-- [Projetos Profissionais](Projetos/Projetos-Profissionais) - Experiências corporativas
-- [Projetos Pessoais](Projetos/Projetos-Pessoais) - Empreendimentos e iniciativas próprias
+- [Projetos Formativos](Projetos-Formativos) - Escola, faculdade e primeiros passos
+- [Projetos Profissionais](Projetos-Profissionais) - Experiências corporativas
+- [Projetos Pessoais](Projetos-Pessoais) - Empreendimentos e iniciativas próprias
 
 ### 🔮 Futuro
-- [Visão de Mundo](Futuro/Visao-de-Mundo) - Perspectivas política, espiritual e tecnológica
-- [Objetivos e Anseios](Futuro/Objetivos-Anseios) - Metas e sonhos
+- [Visão de Mundo](Visao-de-Mundo) - Perspectivas política, espiritual e tecnológica
+- [Objetivos e Anseios](Objetivos-Anseios) - Metas e sonhos
 
 ---
 
